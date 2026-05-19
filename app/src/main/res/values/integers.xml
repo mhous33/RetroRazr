@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 4.47 * 1000 -->
+    <integer name="power_off_anim_duration">4470</integer>
+    <integer name="power_off_start_sound_delay">500</integer>
+    <integer name="power_on_first_frame_duration">3000</integer>
+    <!-- (1.90 * 1000) / 8 = 237.5 -->
+    <integer name="power_on_intermediate_frame_duration">237</integer>
+    <integer name="power_on_last_frame_duration">3000</integer>
+    <integer name="power_on_start_sound_delay">@integer/power_on_first_frame_duration</integer>
+    <!---->
+    <integer name="browser_toast_frame_duration">70</integer>
+    <integer name="icon_frame_duration">70</integer>
+    <integer name="softkey_frame_duration_70">70</integer>
+    <integer name="ss_frame_duration_70">70</integer>
+    <integer name="ss_frame_duration_80">80</integer>
+    <integer name="ss_frame_duration_100">100</integer>
+    <integer name="ss_frame_duration_140">140</integer>
+    <integer name="ss_frame_duration_1000">1000</integer>
+</resources>

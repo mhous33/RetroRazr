@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <import type="android.widget.ImageView" />
+
+        <import type="com.mhous33.retrorazr.R" />
+
+        <variable
+            name="settingsRepository"
+            type="com.mhous33.retrorazr.app.repository.SettingsRepository" />
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+
+        <variable
+            name="currentItem"
+            type="com.mhous33.retrorazr.app.model.MenuItem" />
+
+        <variable
+            name="isScreenSaverMenu"
+            type="Boolean" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@{skinManager.currentSkin.mediaBg}"
+        tools:background="@color/media_bg_moto">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/image_menu_start_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintGuide_begin="@dimen/image_menu_start_guideline" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/image_menu_bottom_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_end="@dimen/image_menu_bottom_guideline" />
+
+        <ImageView
+            android:id="@+id/image_preview"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="@{currentItem.iconRes == R.drawable.transparent ? R.color.colorTransparent : R.color.display_frame}"
+            android:scaleType="@{isScreenSaverMenu ? ImageView.ScaleType.CENTER_INSIDE : (settingsRepository.wallpaperLayoutFitToScreen ? ImageView.ScaleType.CENTER_CROP : ImageView.ScaleType.CENTER_INSIDE)}"
+            app:layout_constraintBottom_toTopOf="@+id/image_menu_bottom_guideline"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@{currentItem.iconRes}"
+            tools:background="@drawable/wp_moto"
+            tools:ignore="ContentDescription"
+            tools:scaleType="centerCrop" />
+
+        <androidx.constraintlayout.helper.widget.Flow
+            android:id="@+id/image_menu_dpad"
+            android:layout_width="@dimen/dpad_bg_width"
+            android:layout_height="@dimen/dpad_bg_height"
+            android:background="@drawable/dpad_bg"
+            android:orientation="vertical"
+            app:constraint_referenced_ids="image_menu_dpad_up,image_menu_dpad_down"
+            app:flow_verticalGap="@dimen/dpad_button_gap_vertical"
+            app:flow_verticalStyle="packed"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/image_menu_start_guideline"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/image_menu_bottom_guideline" />
+
+        <ImageView
+            android:id="@+id/image_menu_dpad_down"
+            android:layout_width="@dimen/dpad_button_width"
+            android:layout_height="@dimen/dpad_button_height"
+            app:srcCompat="@drawable/dpad_down_button"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/image_menu_dpad_up"
+            android:layout_width="@dimen/dpad_button_width"
+            android:layout_height="@dimen/dpad_button_height"
+            app:srcCompat="@drawable/dpad_up_button"
+            tools:ignore="ContentDescription" />
+
+        <androidx.constraintlayout.helper.widget.Flow
+            android:id="@+id/image_title"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:constraint_referenced_ids="image_menu_checkmark,image_menu_phone,image_name"
+            app:flow_horizontalGap="@dimen/image_title_gap_horizontal"
+            app:flow_horizontalStyle="packed"
+            app:layout_constraintBottom_toTopOf="@+id/image_size"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/image_menu_dpad"
+            app:layout_constraintTop_toTopOf="@+id/image_menu_bottom_guideline" />
+
+        <ImageView
+            android:id="@+id/image_menu_checkmark"
+            android:layout_width="@dimen/item_checkmark_image_width"
+            android:layout_height="@dimen/item_checkmark_image_height"
+            android:visibility="@{currentItem.isChecked ? View.VISIBLE : View.GONE}"
+            app:srcCompat="@drawable/item_checkmark_image"
+            app:tint="@{skinManager.currentSkin.mediaText}"
+            tools:ignore="ContentDescription"
+            tools:tint="@color/media_text_moto" />
+
+        <ImageView
+            android:id="@+id/image_menu_phone"
+            android:layout_width="@dimen/icon_small_width"
+            android:layout_height="@dimen/icon_small_height"
+            app:srcCompat="@drawable/icon_phone_small"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/image_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@{currentItem.labelRes}"
+            android:theme="@style/RazrText"
+            app:razrTextColor="@{skinManager.currentSkin.mediaText}"
+            tools:text="@string/string_tools_text"
+            tools:textColor="@color/media_text_moto" />
+
+        <androidx.constraintlayout.helper.widget.Flow
+            android:id="@+id/image_size"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:constraint_referenced_ids="image_size_label,image_size_value"
+            app:flow_horizontalStyle="packed"
+            app:layout_constraintBottom_toTopOf="@id/image_menu_meter_container"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/image_menu_dpad"
+            app:layout_constraintTop_toBottomOf="@+id/image_title" />
+
+        <TextView
+            android:id="@+id/image_size_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_size"
+            android:theme="@style/RazrText"
+            app:razrTextColor="@{skinManager.currentSkin.mediaText}"
+            tools:textColor="@color/media_text_moto" />
+
+        <TextView
+            android:id="@+id/image_size_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@{currentItem.sizeValue}"
+            android:theme="@style/RazrText"
+            app:razrTextColor="@{skinManager.currentSkin.mediaText}"
+            tools:text="@string/label_k"
+            tools:textColor="@color/media_text_moto" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/image_menu_meter_container"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="@{skinManager.currentSkin.meterMarginHorizontal}"
+            android:layout_marginEnd="@{skinManager.currentSkin.meterMarginHorizontal}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/image_menu_dpad"
+            app:layout_constraintTop_toBottomOf="@+id/image_size"
+            tools:layout_marginHorizontal="@dimen/meter_margin_horizontal_moto">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/image_menu_meter_guideline"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="@{currentItem.indexPercent}"
+                tools:layout_constraintGuide_percent="0.5" />
+
+            <ImageView
+                android:id="@+id/image_menu_meter_bg"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/meter_height"
+                android:background="@{skinManager.currentSkin.meterBg}"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:background="@drawable/meter_bg_moto"
+                tools:ignore="ContentDescription" />
+
+            <ImageView
+                android:id="@+id/image_menu_meter"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/meter_height"
+                android:background="@{skinManager.currentSkin.meter}"
+                android:visibility="@{currentItem.iconRes == R.drawable.transparent ? View.GONE : View.VISIBLE}"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/image_menu_meter_guideline"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:background="@drawable/meter_moto"
+                tools:ignore="ContentDescription" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

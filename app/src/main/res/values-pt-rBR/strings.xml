@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0634 -->
+    <string name="dialing_title">Entrando</string>
+    <!-- 02D4 -->
+    <string name="action_back">VOLTA</string>
+    <!-- 02D9 -->
+    <string name="action_change">TROCA</string>
+    <!-- 02DD -->
+    <string name="action_delete">APAGAR</string>
+    <!-- 02E3 -->
+    <string name="action_exit">SAIR</string>
+    <!-- 0305 -->
+    <string name="action_select">SELEC</string>
+    <!-- 11E2 -->
+    <string name="action_alarm_clock">ALARME</string>
+    <!-- 0F68 -->
+    <string name="action_bluetooth_link">BLUETOOTH</string>
+    <!-- 02D6 -->
+    <string name="action_browser">BROWSER</string>
+    <!-- 0412 -->
+    <string name="action_calculator">CALC</string>
+    <!-- 105F -->
+    <string name="action_camera">CÂMERA</string>
+    <!-- 0F6C -->
+    <string name="action_connection">CONECTAR</string>
+    <!-- 02DC -->
+    <string name="action_datebook">ÚLTDATA</string>
+    <!-- 0F6F -->
+    <string name="action_games_apps">JOGO/APL</string>
+    <!-- 135B -->
+    <string name="action_im">IM</string>
+    <!-- 0F74 -->
+    <string name="action_initial_setup">CONF.INICIAL</string>
+    <!-- 0936 -->
+    <string name="action_java_settings">C.JAVA</string>
+    <!-- 02EF -->
+    <string name="action_messages">MENSAG</string>
+    <!-- 0CCB -->
+    <string name="action_multimedia">MÍDIA</string>
+    <!-- 0F75 -->
+    <string name="action_network">REDE</string>
+    <!-- 0F76 -->
+    <string name="action_office_tools">FERRAM</string>
+    <!-- 0F77 -->
+    <string name="action_personalize">PESSOAL</string>
+    <!-- 049F -->
+    <string name="action_phone_status">STATUS</string>
+    <!-- 02F5 -->
+    <string name="action_phonebook">AG.TEL.</string>
+    <!-- 0863 -->
+    <string name="action_pictures">IMAGEM</string>
+    <!-- 02FB -->
+    <string name="action_recent_calls">RECENTE</string>
+    <!-- 0777 -->
+    <string name="action_ring_styles">ESTILOS</string>
+    <!-- 0F7B -->
+    <string name="action_security">SEGUR.</string>
+    <!-- 0628 -->
+    <string name="action_settings">CONFIG</string>
+    <!-- 0309 -->
+    <string name="action_sim_applications">SIM APP</string>
+    <!-- 1436 -->
+    <string name="action_sounds">SOM</string>
+    <!-- 030B -->
+    <string name="action_store">ARMAZ.</string>
+    <!-- 0F7F -->
+    <string name="action_sync">SINCR</string>
+    <!-- 1674 -->
+    <string name="action_video_camera">VÍDEO CAM</string>
+    <!-- 0DB1 -->
+    <string name="action_videos">VÍDEO</string>
+    <!-- 0310 -->
+    <string name="action_voice_records">VOZ</string>
+    <!-- 005E -->
+    <string name="battery_charge_complete">Carga completa</string>
+    <!-- 044D -->
+    <string name="battery_charging">Recarregando</string>
+    <!-- 1269 -->
+    <string name="key_down">Baixo</string>
+    <!-- 00B6 -->
+    <string name="key_left">Esquerda</string>
+    <!-- 0A81 -->
+    <string name="key_left_soft">Tecla fácil esquerda</string>
+    <!-- 011A -->
+    <string name="key_right">Direita</string>
+    <!-- 0A82 -->
+    <string name="key_right_soft">Tecla fácil direita</string>
+    <!-- 127B -->
+    <string name="key_up">Cima</string>
+    <!-- 080C -->
+    <string name="label_bytes">bytes</string>
+    <!-- 07AD -->
+    <string name="label_k">K</string>
+    <!-- 0808 -->
+    <string name="label_size">Tamanho:</string>
+    <!-- 08DE -->
+    <string name="menu_item_alarm_clock">Despertador</string>
+    <!-- 038F -->
+    <string name="menu_item_bluetooth_link">Link Bluetooth</string>
+    <!-- 01C0 -->
+    <string name="menu_item_browser">Browser</string>
+    <!-- 01C1 -->
+    <string name="menu_item_calculator">Calculadora</string>
+    <!-- 1071 -->
+    <string name="menu_item_camera">Câmera</string>
+    <!-- 0067 -->
+    <string name="menu_item_connection">Conexão</string>
+    <!-- 01C8 -->
+    <string name="menu_item_datebook">Compromissos</string>
+    <!-- 0F2C -->
+    <string name="menu_item_games_apps">Jogos &amp; Aplic.</string>
+    <!-- 135B -->
+    <string name="menu_item_im">IM</string>
+    <!-- 01D6 -->
+    <string name="menu_item_initial_setup">Config. Inicial</string>
+    <!-- 0796 -->
+    <string name="menu_item_java_settings">Config. Java</string>
+    <!-- 01E5 -->
+    <string name="menu_item_messages">Mensagens</string>
+    <!-- 0A5F -->
+    <string name="menu_item_multimedia">Multimídia</string>
+    <!-- 00DD -->
+    <string name="menu_item_network">Rede</string>
+    <!-- 0F64 -->
+    <string name="menu_item_office_tools">Ferramentas</string>
+    <!-- 00F6 -->
+    <string name="menu_item_personalize">Personalizar</string>
+    <!-- 00FD -->
+    <string name="menu_item_phone_status">Status do telefone</string>
+    <!-- 00FE -->
+    <string name="menu_item_phonebook">Agenda Telefone</string>
+    <!-- 0AE6 -->
+    <string name="menu_item_pictures">Imagens</string>
+    <!-- 0112 -->
+    <string name="menu_item_recent_calls">Últimas Ligações</string>
+    <!-- 0773 -->
+    <string name="menu_item_ring_styles">Tipos de Campainha</string>
+    <!-- 0123 -->
+    <string name="menu_item_security">Segurança</string>
+    <!-- 0129 -->
+    <string name="menu_item_settings">Configurações</string>
+    <!-- 012F -->
+    <string name="menu_item_sim_applications">Aplicações SIM</string>
+    <!-- 0C11 -->
+    <string name="menu_item_sounds">Sons</string>
+    <!-- 0CCC -->
+    <string name="menu_item_sync">Sinc</string>
+    <!-- 1672 -->
+    <string name="menu_item_video_camera">Video Câmera</string>
+    <!-- 0AE8 -->
+    <string name="menu_item_videos">Vídeos</string>
+    <!-- 0595 -->
+    <string name="menu_item_voice_records">Notas por voz</string>
+    <!-- 0A3F -->
+    <string name="title_clock">Relógio</string>
+    <!-- 05FC -->
+    <string name="title_delay">Atraso</string>
+    <!-- 0241 -->
+    <string name="title_dialing_menu">Menu de discagem</string>
+    <!-- 0F2C -->
+    <string name="title_games_apps">Jogos &amp; Aplic.</string>
+    <!-- 009A -->
+    <string name="title_greeting">Saudação</string>
+    <!-- 0F2D -->
+    <string name="title_home_keys">Teclas Princ.</string>
+    <!-- 139C -->
+    <string name="title_home_screen">Tela inicial</string>
+    <!-- 0A38 -->
+    <string name="title_icons">Ícones</string>
+    <!-- 01D8 -->
+    <string name="title_insert_pause">Inserir Pausa</string>
+    <!-- 01D9 -->
+    <string name="title_insert_wait">Inserir Espera</string>
+    <!-- 0929 -->
+    <string name="title_layout">Layout</string>
+    <!-- 00F6 -->
+    <string name="title_personalize">Personalizar</string>
+    <!-- 0875 -->
+    <string name="title_picture">Imagem</string>
+    <!-- 0879 -->
+    <string name="title_screen_saver">Protetor de Tela</string>
+    <!-- 0125 -->
+    <string name="title_send_message">Enviar Mensagem</string>
+    <!-- 0129 -->
+    <string name="title_settings">Configurações</string>
+    <!-- 1666 -->
+    <string name="title_skin">Interface</string>
+    <!-- 092D -->
+    <string name="title_wallpaper">Papel de parede</string>
+    <!-- 025B -->
+    <string name="toast_changed">Modificado:</string>
+    <!-- 0586 --> <!-- + '\n' -->
+    <string name="toast_not_available">não\ndisponível.</string>
+    <!-- 05ED -->
+    <string name="value_analog">Analógico</string>
+    <!-- 0926 -->
+    <string name="value_center">Centro</string>
+    <!-- 139B -->
+    <string name="value_centered">Centralizado</string>
+    <!-- 05EC -->
+    <string name="value_digital">Digital</string>
+    <!-- 0B20 -->
+    <string name="value_fit_to_screen">Tela-inteira</string>
+    <!-- 1398 -->
+    <string name="value_hide">Ocultar</string>
+    <!-- 139D -->
+    <string name="value_left_justified">Justificado esquerdo</string>
+    <!-- 00ED -->
+    <string name="value_off">Desligado</string>
+    <!-- 03F8 -->
+    <string name="value_one_minute">1 minuto</string>
+    <!-- 1399 -->
+    <string name="value_show">Mostrar</string>
+    <!-- 03F9 -->
+    <string name="value_two_minutes">2 minutos</string>
+    <!-- 0874 -->
+    <string name="wallpaper_none">(Nenhum)</string>
+</resources>

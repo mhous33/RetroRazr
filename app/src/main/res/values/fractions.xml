@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 88 / 176 -->
+    <fraction name="idle_icon_space_horizontal_bias_moto">50%</fraction>
+    <!-- 44 / 176 -->
+    <fraction name="idle_icon_space_horizontal_bias_scarlet">25%</fraction>
+    <!-- 48 / 176 -->
+    <fraction name="idle_icon_space_horizontal_bias_silver">27%</fraction>
+    <!-- 43 / 176 -->
+    <fraction name="idle_icon_space_horizontal_bias_neon">24%</fraction>
+    <!-- 44 / 176 -->
+    <fraction name="idle_icon_space_horizontal_bias_techno">25%</fraction>
+</resources>

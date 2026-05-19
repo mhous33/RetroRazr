@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <variable
+            name="dialNumberViewModel"
+            type="com.mhous33.retrorazr.app.viewmodel.DialNumberViewModel" />
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@{skinManager.currentSkin.backgroundTransparent}"
+        tools:background="@color/background_transparent_moto">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/calling_frame_bottom_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_end="@{skinManager.currentSkin.callingFrameBottomGuideline}"
+            tools:layout_constraintGuide_end="@dimen/calling_frame_bottom_guideline_moto" />
+
+        <ImageView
+            android:id="@+id/calling_frame_left"
+            android:layout_width="@{skinManager.currentSkin.overlayTitlebarLeftWidth,default=@dimen/overlay_titlebar_left_width_moto}"
+            android:layout_height="@{skinManager.currentSkin.overlayTitlebarHeight,default=@dimen/overlay_titlebar_height_moto}"
+            android:layout_marginStart="@dimen/overlay_titlebar_margin_horizontal"
+            android:background="@{skinManager.currentSkin.overlayTitlebarLeft}"
+            app:layout_constraintBottom_toBottomOf="@+id/calling_frame_bottom_guideline"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:background="@drawable/overlay_titlebar_left_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/calling_frame_right"
+            android:layout_width="@{skinManager.currentSkin.overlayBgSideWidth,default=@dimen/overlay_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@dimen/overlay_titlebar_margin_horizontal"
+            android:background="@{skinManager.currentSkin.overlayTitlebarRight}"
+            app:layout_constraintBottom_toBottomOf="@+id/calling_frame_left"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/calling_frame_left"
+            tools:background="@drawable/overlay_titlebar_right_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/calling_frame_center"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.overlayTitlebarCenter}"
+            app:layout_constraintBottom_toBottomOf="@+id/calling_frame_left"
+            app:layout_constraintEnd_toStartOf="@+id/calling_frame_right"
+            app:layout_constraintStart_toEndOf="@+id/calling_frame_left"
+            app:layout_constraintTop_toTopOf="@+id/calling_frame_left"
+            tools:background="@drawable/overlay_titlebar_center_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/calling_frame_icon"
+            android:layout_width="@dimen/icon_width"
+            android:layout_height="@dimen/icon_height"
+            android:layout_marginTop="@{skinManager.currentSkin.iconOverlayMarginTop}"
+            android:layout_marginBottom="@{skinManager.currentSkin.iconOverlayMarginBottom}"
+            app:layout_constraintBottom_toBottomOf="@+id/calling_frame_left"
+            app:layout_constraintEnd_toEndOf="@+id/calling_frame_left"
+            app:layout_constraintStart_toStartOf="@+id/calling_frame_left"
+            app:layout_constraintTop_toTopOf="@+id/calling_frame_left"
+            app:srcCompat="@drawable/icon_calling_frame"
+            tools:ignore="ContentDescription"
+            tools:layout_marginBottom="@dimen/icon_overlay_margin_bottom_moto"
+            tools:layout_marginTop="@dimen/icon_overlay_margin_top_moto" />
+
+        <ImageView
+            android:id="@+id/calling_frame_bg_left"
+            android:layout_width="@{skinManager.currentSkin.overlayBgSideWidth,default=@dimen/overlay_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.overlayBgLeft}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/calling_frame_left"
+            app:layout_constraintTop_toBottomOf="@+id/calling_frame_left"
+            tools:background="@drawable/overlay_bg_left_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/calling_frame_bg_right"
+            android:layout_width="@{skinManager.currentSkin.overlayBgSideWidth,default=@dimen/overlay_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.overlayBgRight}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/calling_frame_right"
+            app:layout_constraintTop_toBottomOf="@+id/calling_frame_right"
+            tools:background="@drawable/overlay_bg_right_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/calling_frame_bg_center"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.callingFrameBgCenter}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/calling_frame_bg_right"
+            app:layout_constraintStart_toEndOf="@+id/calling_frame_bg_left"
+            app:layout_constraintTop_toBottomOf="@+id/calling_frame_left"
+            tools:background="@drawable/calling_frame_bg_center_moto"
+            tools:ignore="ContentDescription" />
+
+        <androidx.constraintlayout.helper.widget.Flow
+            android:id="@+id/tv_title_flow"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:constraint_referenced_ids="tv_title_container,tv_title_colon_container"
+            app:flow_horizontalStyle="packed"
+            app:layout_constraintBottom_toBottomOf="@+id/calling_frame_left"
+            app:layout_constraintEnd_toEndOf="@+id/calling_frame_right"
+            app:layout_constraintStart_toEndOf="@+id/calling_frame_icon"
+            app:layout_constraintTop_toTopOf="@+id/calling_frame_left" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/tv_title_container"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp">
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/tv_title_border"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/dialing_title"
+                android:theme="@style/RazrText.Center.Border"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextOverlayBorder}"
+                tools:textColor="@color/title_text_overlay_border_moto" />
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/tv_title"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/dialing_title"
+                android:theme="@style/RazrText.Center"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextOverlay}"
+                tools:textColor="@color/title_text_overlay_moto" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/tv_title_colon_container"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp">
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/tv_title_colon_border"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/string_colon"
+                android:theme="@style/RazrText.Center.Border"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextOverlayBorder}"
+                tools:textColor="@color/title_text_overlay_border_moto" />
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/tv_title_colon"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/string_colon"
+                android:theme="@style/RazrText.Center"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextOverlay}"
+                tools:textColor="@color/title_text_overlay_moto" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <EditText
+            android:id="@+id/tv_enteringnumber"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@{skinManager.currentSkin.dialingNumberMarginHorizontal}"
+            android:layout_marginEnd="@{skinManager.currentSkin.dialingNumberMarginHorizontal}"
+            android:layout_marginBottom="@{skinManager.currentSkin.dialingNumberMarginBottom}"
+            android:background="@drawable/transparent"
+            android:gravity="end"
+            android:inputType="phone"
+            android:text="@{dialNumberViewModel.displayedNumber}"
+            android:textCursorDrawable="@{skinManager.currentSkin.cursor}"
+            android:theme="@style/RazrText.DialingNumber"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/calling_frame_bg_center"
+            app:layout_constraintStart_toStartOf="@+id/calling_frame_bg_center"
+            app:razrTextColor="@{skinManager.currentSkin.callingNumber}"
+            tools:ignore="Autofill,LabelFor"
+            tools:layout_marginBottom="@dimen/dialing_number_margin_bottom_moto"
+            tools:layout_marginHorizontal="@dimen/dialing_number_margin_horizontal_moto"
+            tools:text="1234567890"
+            tools:textColor="@color/calling_number_moto"
+            tools:textCursorDrawable="@drawable/cursor_moto" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

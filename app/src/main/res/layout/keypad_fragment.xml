@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="buttonsViewModel"
+            type="com.mhous33.retrorazr.app.viewmodel.ButtonsViewModel" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/hw_keypad"
+        android:theme="@style/KeypadTheme">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/left_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintGuide_begin="@dimen/keypad_left_guideline" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/right_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintGuide_end="@dimen/keypad_right_guideline" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/bottom_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_end="@dimen/keypad_bottom_guideline" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/body_content_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_begin="@dimen/keypad_top_guideline" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/command_btn_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_end="@dimen/command_btn_guideline" />
+
+        <Button
+            android:id="@+id/left_soft_key"
+            android:layout_width="@dimen/softkeys_btn_width"
+            android:layout_height="@dimen/softkeys_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onLeftSoftKeyClick(v)}"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline"
+            app:layout_constraintTop_toTopOf="@+id/body_content_guideline" />
+
+        <Button
+            android:id="@+id/center_soft_key"
+            android:layout_width="@dimen/softkeys_btn_width"
+            android:layout_height="@dimen/softkeys_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onCenterSoftKeyClick(v)}"
+            app:layout_constraintEnd_toStartOf="@+id/right_soft_key"
+            app:layout_constraintStart_toEndOf="@+id/left_soft_key"
+            app:layout_constraintTop_toTopOf="@+id/body_content_guideline" />
+
+        <Button
+            android:id="@+id/right_soft_key"
+            android:layout_width="@dimen/softkeys_btn_width"
+            android:layout_height="@dimen/softkeys_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onRightSoftKeyClick(v)}"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline"
+            app:layout_constraintTop_toTopOf="@+id/body_content_guideline" />
+
+        <Button
+            android:id="@+id/button_browser"
+            android:layout_width="@dimen/command_btn_width"
+            android:layout_height="@dimen/command_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onBrowserButtonClick(v)}"
+            app:layout_constraintBottom_toTopOf="@+id/button_call"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline"
+            app:layout_constraintTop_toBottomOf="@+id/command_btn_guideline" />
+
+        <Button
+            android:id="@+id/button_call"
+            android:layout_width="@dimen/command_btn_width"
+            android:layout_height="@dimen/command_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onCallButtonClick(v)}"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline"
+            app:layout_constraintTop_toBottomOf="@+id/button_browser" />
+
+        <Button
+            android:id="@+id/button_clear"
+            android:layout_width="@dimen/command_btn_width"
+            android:layout_height="@dimen/command_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onClearButtonClick(v)}"
+            android:onLongClick="@{v -> buttonsViewModel.onClearButtonLongClick(v)}"
+            app:layout_constraintBottom_toTopOf="@+id/button_end"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline"
+            app:layout_constraintTop_toBottomOf="@+id/command_btn_guideline" />
+
+        <Button
+            android:id="@+id/button_end"
+            android:layout_width="@dimen/command_btn_width"
+            android:layout_height="@dimen/command_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onEndButtonClick(v)}"
+            android:onLongClick="@{v -> buttonsViewModel.onEndButtonLongClick(v)}"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline"
+            app:layout_constraintTop_toBottomOf="@+id/button_clear" />
+
+        <Button
+            android:id="@+id/up_key"
+            android:layout_width="@dimen/directions_btn_width"
+            android:layout_height="@dimen/directions_btn_height"
+            android:layout_margin="@dimen/directions_btn_margin"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline"
+            app:layout_constraintTop_toBottomOf="@+id/center_soft_key" />
+
+        <Button
+            android:id="@+id/center_key"
+            android:layout_width="@dimen/center_btn_width"
+            android:layout_height="@dimen/center_btn_height"
+            android:layout_margin="@dimen/directions_btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onClickCenter(v)}"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline"
+            app:layout_constraintTop_toBottomOf="@+id/up_key" />
+
+        <Button
+            android:id="@+id/down_key"
+            android:layout_width="@dimen/directions_btn_width"
+            android:layout_height="@dimen/directions_btn_height"
+            android:layout_margin="@dimen/directions_btn_margin"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline"
+            app:layout_constraintTop_toBottomOf="@+id/center_key" />
+
+        <Button
+            android:id="@+id/left_key"
+            android:layout_width="@dimen/directions_btn_width"
+            android:layout_height="@dimen/directions_btn_height"
+            android:layout_margin="@dimen/directions_btn_margin"
+            app:layout_constraintBottom_toBottomOf="@+id/center_key"
+            app:layout_constraintEnd_toStartOf="@+id/center_key"
+            app:layout_constraintTop_toTopOf="@+id/center_key" />
+
+        <Button
+            android:id="@+id/right_key"
+            android:layout_width="@dimen/directions_btn_width"
+            android:layout_height="@dimen/directions_btn_height"
+            android:layout_margin="@dimen/directions_btn_margin"
+            app:layout_constraintBottom_toBottomOf="@+id/center_key"
+            app:layout_constraintStart_toEndOf="@+id/center_key"
+            app:layout_constraintTop_toTopOf="@+id/center_key" />
+
+        <Button
+            android:id="@+id/button_asterisk"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '*')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '*')}"
+            app:layout_constraintBottom_toBottomOf="@+id/bottom_guideline"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline" />
+
+        <Button
+            android:id="@+id/button_0"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '0')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '0')}"
+            app:layout_constraintBottom_toBottomOf="@+id/bottom_guideline"
+            app:layout_constraintEnd_toStartOf="@+id/button_hash"
+            app:layout_constraintStart_toEndOf="@+id/button_asterisk" />
+
+        <Button
+            android:id="@+id/button_hash"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '#')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '#')}"
+            app:layout_constraintBottom_toBottomOf="@+id/bottom_guideline"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline" />
+
+        <Button
+            android:id="@+id/button_7"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '7')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '7')}"
+            app:layout_constraintBottom_toTopOf="@+id/button_asterisk"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline" />
+
+        <Button
+            android:id="@+id/button_8"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '8')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '8')}"
+            app:layout_constraintBottom_toTopOf="@+id/button_0"
+            app:layout_constraintEnd_toStartOf="@+id/button_9"
+            app:layout_constraintStart_toEndOf="@+id/button_7" />
+
+        <Button
+            android:id="@+id/button_9"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '9')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '9')}"
+            app:layout_constraintBottom_toBottomOf="@+id/button_7"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline"
+            app:layout_constraintTop_toTopOf="@+id/button_7" />
+
+        <Button
+            android:id="@+id/button_4"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '4')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '4')}"
+            app:layout_constraintBottom_toTopOf="@+id/button_7"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline" />
+
+        <Button
+            android:id="@+id/button_5"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '5')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '5')}"
+            app:layout_constraintBottom_toTopOf="@+id/button_8"
+            app:layout_constraintEnd_toStartOf="@+id/button_6"
+            app:layout_constraintStart_toEndOf="@+id/button_4" />
+
+        <Button
+            android:id="@+id/button_6"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '6')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '6')}"
+            app:layout_constraintBottom_toBottomOf="@+id/button_4"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline"
+            app:layout_constraintTop_toTopOf="@+id/button_4" />
+
+        <Button
+            android:id="@+id/button_1"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '1')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '1')}"
+            app:layout_constraintBottom_toTopOf="@+id/button_4"
+            app:layout_constraintStart_toStartOf="@+id/left_guideline" />
+
+        <Button
+            android:id="@+id/button_2"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '2')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '2')}"
+            app:layout_constraintBottom_toTopOf="@+id/button_5"
+            app:layout_constraintEnd_toStartOf="@+id/button_3"
+            app:layout_constraintStart_toEndOf="@+id/button_1" />
+
+        <Button
+            android:id="@+id/button_3"
+            android:layout_width="@dimen/digit_btn_width"
+            android:layout_height="@dimen/digit_btn_height"
+            android:layout_margin="@dimen/btn_margin"
+            android:onClick="@{v -> buttonsViewModel.onDigitButtonClick(v, '3')}"
+            android:onLongClick="@{v -> buttonsViewModel.onDigitButtonLongClick(v, '3')}"
+            app:layout_constraintBottom_toBottomOf="@+id/button_1"
+            app:layout_constraintEnd_toEndOf="@+id/right_guideline"
+            app:layout_constraintTop_toTopOf="@+id/button_1" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

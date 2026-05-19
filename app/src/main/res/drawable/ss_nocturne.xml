@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+    <item
+        android:drawable="@drawable/ss_nocturne_01"
+        android:duration="@integer/ss_frame_duration_100" />
+    <item
+        android:drawable="@drawable/ss_nocturne_02"
+        android:duration="@integer/ss_frame_duration_100" />
+    <item
+        android:drawable="@drawable/ss_nocturne_03"
+        android:duration="@integer/ss_frame_duration_100" />
+    <item
+        android:drawable="@drawable/ss_nocturne_04"
+        android:duration="@integer/ss_frame_duration_100" />
+    <item
+        android:drawable="@drawable/ss_nocturne_05"
+        android:duration="@integer/ss_frame_duration_100" />
+    <item
+        android:drawable="@drawable/ss_nocturne_06"
+        android:duration="@integer/ss_frame_duration_100" />
+    <item
+        android:drawable="@drawable/ss_nocturne_07"
+        android:duration="@integer/ss_frame_duration_100" />
+    <item
+        android:drawable="@drawable/ss_nocturne_08"
+        android:duration="@integer/ss_frame_duration_100" />
+    <item
+        android:drawable="@drawable/ss_nocturne_09"
+        android:duration="@integer/ss_frame_duration_100" />
+</animation-list>

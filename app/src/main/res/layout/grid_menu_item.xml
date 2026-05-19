@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+
+        <variable
+            name="isSubMenuItem"
+            type="Boolean" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@{isSubMenuItem ? skinManager.currentSkin.subMenuGridItemMarginVertical : skinManager.currentSkin.mainMenuGridItemMarginVertical}"
+        android:layout_marginBottom="@{isSubMenuItem ? skinManager.currentSkin.subMenuGridItemMarginVertical : skinManager.currentSkin.mainMenuGridItemMarginVertical}"
+        tools:layout_marginVertical="@dimen/main_menu_grid_item_margin_vertical_moto">
+
+        <ImageView
+            android:id="@+id/grid_menu_item_highlight"
+            android:layout_width="@{skinManager.currentSkin.gridMenuItemWidth,default=@dimen/grid_menu_item_width_moto}"
+            android:layout_height="@{skinManager.currentSkin.gridMenuItemHeight,default=@dimen/grid_menu_item_height_moto}"
+            android:background="@{skinManager.currentSkin.gridMenuItemHighlight}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:background="@drawable/grid_menu_item_highlight_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/grid_menu_item_icon"
+            android:layout_width="@dimen/idle_icon_width"
+            android:layout_height="@dimen/idle_icon_height"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription"
+            tools:src="@mipmap/ic_launcher_retromoto" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

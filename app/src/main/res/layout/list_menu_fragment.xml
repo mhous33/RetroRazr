@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@{skinManager.currentSkin.backgroundTransparent}"
+        tools:background="@color/background_transparent_moto">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/list_menu_top_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_begin="@dimen/list_menu_top_guideline" />
+
+        <androidx.constraintlayout.helper.widget.Flow
+            android:id="@+id/list_menu_titlebar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/list_menu_titlebar_height"
+            android:background="@{skinManager.currentSkin.listMenuTitlebar}"
+            android:orientation="horizontal"
+            app:constraint_referenced_ids="list_menu_phone,list_menu_title_container"
+            app:flow_horizontalGap="@dimen/list_menu_titlebar_gap_horizontal"
+            app:flow_horizontalStyle="packed"
+            app:layout_constraintTop_toTopOf="@+id/list_menu_top_guideline"
+            tools:background="@drawable/list_menu_titlebar_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/list_menu_phone"
+            android:layout_width="@dimen/icon_small_width"
+            android:layout_height="@dimen/icon_small_height"
+            app:srcCompat="@drawable/icon_phone_small"
+            tools:ignore="ContentDescription" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/list_menu_title_container"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp">
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/list_menu_title_border"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText.Center.Border"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextListBorder}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/title_text_list_border_moto" />
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/list_menu_title"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText.Center"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextList}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/title_text_list_moto" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageView
+            android:id="@+id/list_menu_scrollbar"
+            android:layout_width="@{skinManager.currentSkin.scrollbarWidth,default=@dimen/scrollbar_width_moto}"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.scrollbarTrack}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/list_menu_titlebar"
+            app:scrollbarTrackVisibility="@{context.resources.getBoolean(skinManager.currentSkin.scrollbarTrackAlwaysVisible)}"
+            app:targetRecyclerView="@{listMenu}"
+            tools:background="@drawable/scrollbar_track_moto"
+            tools:ignore="ContentDescription" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/list_menu"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:paddingTop="@{skinManager.currentSkin.listMenuPaddingTop}"
+            android:paddingBottom="@{skinManager.currentSkin.listMenuPaddingBottom}"
+            android:scrollbarSize="@{skinManager.currentSkin.scrollbarWidth}"
+            android:scrollbarThumbVertical="@{skinManager.currentSkin.scrollbarThumb}"
+            android:theme="@style/Scrollbar"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/list_menu_titlebar"
+            tools:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/list_menu_item"
+            tools:paddingBottom="@dimen/list_menu_padding_bottom_moto"
+            tools:paddingTop="@dimen/list_menu_padding_top_moto"
+            tools:scrollbarSize="@dimen/scrollbar_width_moto"
+            tools:scrollbarThumbVertical="@drawable/scrollbar_thumb_moto" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

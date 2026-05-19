@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <attr name="state_no_soft_key_pressed" format="boolean" />
+    <attr name="state_center_soft_key_pressed" format="boolean" />
+    <attr name="state_left_soft_key_pressed" format="boolean" />
+    <attr name="state_right_soft_key_pressed" format="boolean" />
+
+    <declare-styleable name="AnalogClockView">
+        <attr name="clockFace" format="reference" />
+        <attr name="clockHandsColor" format="color" />
+        <attr name="clockHandsShadowColor" format="color" />
+        <attr name="clockHandWidth" format="dimension" />
+        <attr name="clockHourHandLength" format="dimension" />
+        <attr name="clockMinuteHandLength" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="BorderedTextView">
+        <!--<attr name="textBorderWidth" format="float" />-->
+        <attr name="textBorderWidth" format="dimension" />
+        <attr name="underlineColor" format="color" />
+        <attr name="underlineHeight" format="dimension" />
+    </declare-styleable>
+
+</resources>

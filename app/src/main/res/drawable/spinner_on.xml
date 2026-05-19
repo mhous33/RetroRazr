@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="true">
+    <item
+        android:drawable="@drawable/ui_powerup_01"
+        android:duration="@integer/power_on_first_frame_duration" />
+    <item
+        android:drawable="@drawable/ui_powerup_02"
+        android:duration="@integer/power_on_intermediate_frame_duration" />
+    <item
+        android:drawable="@drawable/ui_powerup_03"
+        android:duration="@integer/power_on_intermediate_frame_duration" />
+    <item
+        android:drawable="@drawable/ui_powerup_04"
+        android:duration="@integer/power_on_intermediate_frame_duration" />
+    <item
+        android:drawable="@drawable/ui_powerup_05"
+        android:duration="@integer/power_on_intermediate_frame_duration" />
+    <item
+        android:drawable="@drawable/ui_powerup_06"
+        android:duration="@integer/power_on_intermediate_frame_duration" />
+    <item
+        android:drawable="@drawable/ui_powerup_07"
+        android:duration="@integer/power_on_intermediate_frame_duration" />
+    <item
+        android:drawable="@drawable/ui_powerup_08"
+        android:duration="@integer/power_on_intermediate_frame_duration" />
+    <item
+        android:drawable="@drawable/ui_powerup_09"
+        android:duration="@integer/power_on_intermediate_frame_duration" />
+    <item
+        android:drawable="@drawable/ui_powerup_10"
+        android:duration="@integer/power_on_last_frame_duration" />
+</animation-list>

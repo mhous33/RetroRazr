@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="true">
+    <item
+        android:drawable="@drawable/softkey_button_center_normal_neon_01"
+        android:duration="@integer/softkey_frame_duration_70" />
+    <item
+        android:drawable="@drawable/softkey_button_center_normal_neon_02"
+        android:duration="@integer/softkey_frame_duration_70" />
+    <item
+        android:drawable="@drawable/softkey_button_center_normal_neon_03"
+        android:duration="@integer/softkey_frame_duration_70" />
+    <item
+        android:drawable="@drawable/softkey_button_center_normal_neon_04"
+        android:duration="@integer/softkey_frame_duration_70" />
+    <item
+        android:drawable="@drawable/softkey_button_center_normal_neon_05"
+        android:duration="@integer/softkey_frame_duration_70" />
+    <item
+        android:drawable="@drawable/softkey_button_center_normal_neon_06"
+        android:duration="@integer/softkey_frame_duration_70" />
+    <item
+        android:drawable="@drawable/softkey_button_center_normal_neon_07"
+        android:duration="@integer/softkey_frame_duration_70" />
+</animation-list>

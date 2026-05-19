@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0634 -->
+    <string name="dialing_title">Entrée</string>
+    <!-- 02D4 -->
+    <string name="action_back">PRÉCÉD.</string>
+    <!-- 02D9 -->
+    <string name="action_change">CHANGER</string>
+    <!-- 02DD -->
+    <string name="action_delete">EFFACER</string>
+    <!-- 02E3 -->
+    <string name="action_exit">QUITTER</string>
+    <!-- 0305 -->
+    <string name="action_select">SÉLECT.</string>
+    <!-- 11E2 -->
+    <string name="action_alarm_clock">R.MATIN</string>
+    <!-- 0F68 -->
+    <string name="action_bluetooth_link">BLUETOOTH</string>
+    <!-- 02D6 -->
+    <string name="action_browser">NAVIGAT.</string>
+    <!-- 0412 -->
+    <string name="action_calculator">CALC</string>
+    <!-- 105F -->
+    <string name="action_camera">CAMÉRA</string>
+    <!-- 0F6C -->
+    <string name="action_connection">CONNECTER</string>
+    <!-- 02DC -->
+    <string name="action_datebook">CALENDR</string>
+    <!-- 0F6F -->
+    <string name="action_games_apps">JEUX.APP</string>
+    <!-- 135B -->
+    <string name="action_im">MI</string>
+    <!-- 0F74 -->
+    <string name="action_initial_setup">CONFIG.INI</string>
+    <!-- 0936 -->
+    <string name="action_java_settings">CONFJAV</string>
+    <!-- 02EF -->
+    <string name="action_messages">MESSAGE</string>
+    <!-- 0CCB -->
+    <string name="action_multimedia">MÉDIA</string>
+    <!-- 0F75 -->
+    <string name="action_network">RÉSEAU</string>
+    <!-- 0F76 -->
+    <string name="action_office_tools">BUREAU</string>
+    <!-- 0F77 -->
+    <string name="action_personalize">PERSONNELLE</string>
+    <!-- 049F -->
+    <string name="action_phone_status">ÉTAT</string>
+    <!-- 02F5 -->
+    <string name="action_phonebook">ANNUAIR</string>
+    <!-- 0863 -->
+    <string name="action_pictures">IMAGE</string>
+    <!-- 02FB -->
+    <string name="action_recent_calls">RÉCENT</string>
+    <!-- 0777 -->
+    <string name="action_ring_styles">MODES</string>
+    <!-- 0F7B -->
+    <string name="action_security">SÉCURITÉ</string>
+    <!-- 0628 -->
+    <string name="action_settings">CONFIG.</string>
+    <!-- 0309 -->
+    <string name="action_sim_applications">APP. SIM</string>
+    <!-- 1436 -->
+    <string name="action_sounds">SON</string>
+    <!-- 030B -->
+    <string name="action_store">MÉMORI.</string>
+    <!-- 0F7F -->
+    <string name="action_sync">SYNC</string>
+    <!-- 1674 -->
+    <string name="action_video_camera">CAM VIDÉO</string>
+    <!-- 0DB1 -->
+    <string name="action_videos">VIDÉO</string>
+    <!-- 0310 -->
+    <string name="action_voice_records">VOIX</string>
+    <!-- 005E -->
+    <string name="battery_charge_complete">Charge complète</string>
+    <!-- 044D -->
+    <string name="battery_charging">En charge</string>
+    <!-- 1269 -->
+    <string name="key_down">Bas</string>
+    <!-- 00B6 -->
+    <string name="key_left">Gauche</string>
+    <!-- 0A81 -->
+    <string name="key_left_soft">Touche programmable gauche</string>
+    <!-- 011A -->
+    <string name="key_right">Droit</string>
+    <!-- 0A82 -->
+    <string name="key_right_soft">Touche programmable droite</string>
+    <!-- 127B -->
+    <string name="key_up">Haut</string>
+    <!-- 080C -->
+    <string name="label_bytes">octets</string>
+    <!-- 07AD -->
+    <string name="label_k">K</string>
+    <!-- 0808 -->
+    <string name="label_size">Taille:</string>
+    <!-- 08DE -->
+    <string name="menu_item_alarm_clock">Réveille-matin</string>
+    <!-- 038F -->
+    <string name="menu_item_bluetooth_link">Lien Bluetooth</string>
+    <!-- 01C0 -->
+    <string name="menu_item_browser">Navigateur</string>
+    <!-- 01C1 -->
+    <string name="menu_item_calculator">Calculatrice</string>
+    <!-- 1071 -->
+    <string name="menu_item_camera">Caméra</string>
+    <!-- 0067 -->
+    <string name="menu_item_connection">Connexion</string>
+    <!-- 01C8 -->
+    <string name="menu_item_datebook">Calendrier</string>
+    <!-- 0F2C -->
+    <string name="menu_item_games_apps">Jeux et applications</string>
+    <!-- 135B -->
+    <string name="menu_item_im">MI</string>
+    <!-- 01D6 -->
+    <string name="menu_item_initial_setup">Config. initiale</string>
+    <!-- 0796 -->
+    <string name="menu_item_java_settings">Config. Java</string>
+    <!-- 01E5 -->
+    <string name="menu_item_messages">Messages</string>
+    <!-- 0A5F -->
+    <string name="menu_item_multimedia">Multimédia</string>
+    <!-- 00DD -->
+    <string name="menu_item_network">Réseau</string>
+    <!-- 0F64 -->
+    <string name="menu_item_office_tools">Outils bureau</string>
+    <!-- 00F6 -->
+    <string name="menu_item_personalize">Personnaliser</string>
+    <!-- 00FD -->
+    <string name="menu_item_phone_status">État téléphone</string>
+    <!-- 00FE -->
+    <string name="menu_item_phonebook">Annuaire</string>
+    <!-- 0AE6 -->
+    <string name="menu_item_pictures">Images</string>
+    <!-- 0112 -->
+    <string name="menu_item_recent_calls">Derniers appels</string>
+    <!-- 0773 -->
+    <string name="menu_item_ring_styles">Modes de sonnerie</string>
+    <!-- 0123 -->
+    <string name="menu_item_security">Sécurité</string>
+    <!-- 0129 -->
+    <string name="menu_item_settings">Réglages</string>
+    <!-- 012F -->
+    <string name="menu_item_sim_applications">Applications SIM</string>
+    <!-- 0C11 -->
+    <string name="menu_item_sounds">Sons</string>
+    <!-- 0CCC -->
+    <string name="menu_item_sync">Synchronisation</string>
+    <!-- 1672 -->
+    <string name="menu_item_video_camera">Caméra vidéo</string>
+    <!-- 0AE8 -->
+    <string name="menu_item_videos">Vidéos</string>
+    <!-- 0595 -->
+    <string name="menu_item_voice_records">Enregistrements vocaux</string>
+    <!-- 0A3F -->
+    <string name="title_clock">Horloge</string>
+    <!-- 05FC -->
+    <string name="title_delay">Délai</string>
+    <!-- 0241 -->
+    <string name="title_dialing_menu">Menu Composition</string>
+    <!-- 0F2C -->
+    <string name="title_games_apps">Jeux et applications</string>
+    <!-- 009A -->
+    <string name="title_greeting">Accueil</string>
+    <!-- 0F2D -->
+    <string name="title_home_keys">Touches Début</string>
+    <!-- 139C -->
+    <string name="title_home_screen">Écran d\'accueil</string>
+    <!-- 0A38 -->
+    <string name="title_icons">Icônes</string>
+    <!-- 01D8 -->
+    <string name="title_insert_pause">Insérer intervalle</string>
+    <!-- 01D9 -->
+    <string name="title_insert_wait">Insérer pause</string>
+    <!-- 0929 -->
+    <string name="title_layout">Schéma</string>
+    <!-- 00F6 -->
+    <string name="title_personalize">Personnaliser</string>
+    <!-- 0875 -->
+    <string name="title_picture">Image</string>
+    <!-- 0879 -->
+    <string name="title_screen_saver">Économiseur d\'écran</string>
+    <!-- 0125 -->
+    <string name="title_send_message">Envoyer message</string>
+    <!-- 0129 -->
+    <string name="title_settings">Réglages</string>
+    <!-- 1666 -->
+    <string name="title_skin">Habillage</string>
+    <!-- 092D -->
+    <string name="title_wallpaper">Papier peint</string>
+    <!-- 025B -->
+    <string name="toast_changed">Changé:</string>
+    <!-- 0586 --> <!-- + '\n' -->
+    <string name="toast_not_available">non\ndisponible.</string>
+    <!-- 05ED -->
+    <string name="value_analog">Analogique</string>
+    <!-- 0926 -->
+    <string name="value_center">Centre</string>
+    <!-- 139B -->
+    <string name="value_centered">Centré</string>
+    <!-- 05EC -->
+    <string name="value_digital">Numérique</string>
+    <!-- 0B20 -->
+    <string name="value_fit_to_screen">Plein écran</string>
+    <!-- 1398 -->
+    <string name="value_hide">Cacher</string>
+    <!-- 139D -->
+    <string name="value_left_justified">Justifié à gauche</string>
+    <!-- 00ED -->
+    <string name="value_off">Non</string>
+    <!-- 03F8 -->
+    <string name="value_one_minute">1 minute</string>
+    <!-- 1399 -->
+    <string name="value_show">Montrer</string>
+    <!-- 03F9 -->
+    <string name="value_two_minutes">2 minutes</string>
+    <!-- 0874 -->
+    <string name="wallpaper_none">(Aucun)</string>
+</resources>

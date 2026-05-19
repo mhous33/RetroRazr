@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/display_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/display_frame">
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/display_full_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/display_off" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

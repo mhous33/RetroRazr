@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+    <item
+        android:drawable="@drawable/ss_moto_01"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_02"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_03"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_04"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_05"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_06"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_07"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_08"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_09"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_10"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_11"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_12"
+        android:duration="@integer/ss_frame_duration_70" />
+    <item
+        android:drawable="@drawable/ss_moto_13"
+        android:duration="@integer/ss_frame_duration_1000" />
+</animation-list>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <import type="com.mhous33.retrorazr.R" />
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+
+        <variable
+            name="isSingleRowGrid"
+            type="Boolean" />
+
+        <variable
+            name="isTwoColumnGrid"
+            type="Boolean" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@{skinManager.currentSkin.backgroundTransparent}"
+        tools:background="@color/background_transparent_moto">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/sub_menu_grid_titlebar_bottom_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_begin="@{isSingleRowGrid ? R.dimen.single_row_grid_titlebar_bottom_guideline : R.dimen.sub_menu_grid_titlebar_bottom_guideline}"
+            tools:layout_constraintGuide_begin="@dimen/sub_menu_grid_titlebar_bottom_guideline" />
+
+        <ImageView
+            android:id="@+id/sub_menu_grid_titlebar"
+            android:layout_width="match_parent"
+            android:layout_height="@{skinManager.currentSkin.subMenuGridTitlebarHeight,default=@dimen/sub_menu_grid_titlebar_height_moto}"
+            android:layout_marginStart="@dimen/sub_menu_grid_titlebar_margin_horizontal"
+            android:layout_marginEnd="@dimen/sub_menu_grid_titlebar_margin_horizontal"
+            android:background="@{skinManager.currentSkin.subMenuTitlebar}"
+            app:layout_constraintBottom_toBottomOf="@+id/sub_menu_grid_titlebar_bottom_guideline"
+            tools:background="@drawable/sub_menu_titlebar_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/sub_menu_grid_bg_left"
+            android:layout_width="@{skinManager.currentSkin.overlayBgSideWidth,default=@dimen/overlay_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.overlayBgLeft}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/sub_menu_grid_titlebar"
+            app:layout_constraintTop_toBottomOf="@+id/sub_menu_grid_titlebar"
+            tools:background="@drawable/overlay_bg_left_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/sub_menu_grid_bg_right"
+            android:layout_width="@{skinManager.currentSkin.overlayBgSideWidth,default=@dimen/overlay_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.overlayBgRight}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/sub_menu_grid_titlebar"
+            app:layout_constraintTop_toBottomOf="@+id/sub_menu_grid_titlebar"
+            tools:background="@drawable/overlay_bg_right_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/sub_menu_grid_bg_center"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@{isSingleRowGrid ? skinManager.currentSkin.singleRowGridBgCenter : skinManager.currentSkin.subMenuGridBgCenter}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/sub_menu_grid_bg_right"
+            app:layout_constraintStart_toEndOf="@+id/sub_menu_grid_bg_left"
+            app:layout_constraintTop_toBottomOf="@+id/sub_menu_grid_titlebar"
+            tools:background="@drawable/sub_menu_grid_bg_center_moto"
+            tools:ignore="ContentDescription" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/sub_menu_grid_title_container"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="@+id/sub_menu_grid_titlebar"
+            app:layout_constraintEnd_toEndOf="@+id/sub_menu_grid_titlebar"
+            app:layout_constraintStart_toStartOf="@+id/sub_menu_grid_titlebar"
+            app:layout_constraintTop_toTopOf="@+id/sub_menu_grid_titlebar">
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/sub_menu_grid_title_border"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText.Center.Border"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextSubMenuBorder}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/title_text_sub_menu_border_moto" />
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/sub_menu_grid_title"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText.Center"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextSubMenu}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/title_text_sub_menu_moto" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/sub_menu_grid"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@{isTwoColumnGrid ? skinManager.currentSkin.twoColumnGridMarginHorizontal : skinManager.currentSkin.subMenuGridMarginHorizontal}"
+            android:layout_marginTop="@{isSingleRowGrid ? R.dimen.single_row_grid_margin_top : R.dimen.sub_menu_grid_margin_top}"
+            android:layout_marginEnd="@{isTwoColumnGrid ? skinManager.currentSkin.twoColumnGridMarginHorizontal : skinManager.currentSkin.subMenuGridMarginHorizontal}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/sub_menu_grid_bg_center"
+            app:layout_constraintStart_toStartOf="@+id/sub_menu_grid_bg_center"
+            app:layout_constraintTop_toTopOf="@+id/sub_menu_grid_bg_center"
+            tools:itemCount="5"
+            tools:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            tools:layout_marginHorizontal="@dimen/sub_menu_grid_margin_horizontal_moto"
+            tools:layout_marginTop="@dimen/sub_menu_grid_margin_top"
+            tools:listitem="@layout/grid_menu_item"
+            tools:spanCount="3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- razr_activity -->
+    <dimen name="display_padding_bottom" tools:ignore="PxUsage">8px</dimen> <!--56px</dimen>-->
+    <dimen name="display_padding_left" tools:ignore="PxUsage">31px</dimen>
+    <dimen name="display_padding_right" tools:ignore="PxUsage">32px</dimen>
+    <dimen name="display_padding_top" tools:ignore="PxUsage">47px</dimen> <!--46px</dimen>-->
+    <dimen name="hinge_bottom_margin" tools:ignore="PxUsage">998px</dimen>
+    <dimen name="hinge_height" tools:ignore="PxUsage">180px</dimen>
+    <!---->
+    <dimen name="razr_height" tools:ignore="PxUsage">2143px</dimen> <!--2142px</dimen>-->
+    <dimen name="razr_width" tools:ignore="PxUsage">876px</dimen>
+
+    <!-- keypad_fragment -->
+    <dimen name="btn_margin" tools:ignore="PxUsage">15px</dimen>
+    <dimen name="center_btn_height" tools:ignore="PxUsage">122px</dimen>
+    <dimen name="center_btn_width" tools:ignore="PxUsage">122px</dimen>
+    <dimen name="command_btn_guideline" tools:ignore="PxUsage">850px</dimen>
+    <dimen name="command_btn_height" tools:ignore="PxUsage">130px</dimen>
+    <dimen name="command_btn_width" tools:ignore="PxUsage">190px</dimen>
+    <dimen name="digit_btn_height" tools:ignore="PxUsage">108px</dimen>
+    <dimen name="digit_btn_width" tools:ignore="PxUsage">235px</dimen>
+    <dimen name="directions_btn_height" tools:ignore="PxUsage">90px</dimen>
+    <dimen name="directions_btn_margin" tools:ignore="PxUsage">10px</dimen>
+    <dimen name="directions_btn_width" tools:ignore="PxUsage">90px</dimen>
+    <dimen name="keypad_bottom_guideline" tools:ignore="PxUsage">40px</dimen>
+    <dimen name="keypad_left_guideline" tools:ignore="PxUsage">45px</dimen>
+    <dimen name="keypad_right_guideline" tools:ignore="PxUsage">45px</dimen>
+    <dimen name="keypad_top_guideline" tools:ignore="PxUsage">10px</dimen>
+    <dimen name="softkeys_btn_height" tools:ignore="PxUsage">90px</dimen>
+    <dimen name="softkeys_btn_width" tools:ignore="PxUsage">235px</dimen>
+
+    <!-- idle_base_fragment -->
+    <dimen name="idle_soft_key_bar_height" tools:ignore="PxUsage">88px</dimen>
+
+    <dimen name="idle_soft_key_bar_text_margin_moto" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="idle_soft_key_bar_text_margin_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="idle_soft_key_bar_text_margin_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="idle_soft_key_bar_text_margin_neon" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="idle_soft_key_bar_text_margin_techno" tools:ignore="PxUsage">8px</dimen>
+
+    <dimen name="idle_soft_key_center_height" tools:ignore="PxUsage">88px</dimen>
+    <dimen name="idle_soft_key_center_width" tools:ignore="PxUsage">93px</dimen> <!--80px</dimen>-->
+    <dimen name="status_bar_height" tools:ignore="PxUsage">90px</dimen>
+    <!---->
+    <dimen name="bluetooth_icon_width" tools:ignore="PxUsage">64px</dimen>
+    <dimen name="gprs_icon_width" tools:ignore="PxUsage">56px</dimen>
+    <dimen name="ring_style_icon_width" tools:ignore="PxUsage">76px</dimen>
+    <dimen name="status_icon_height" tools:ignore="PxUsage">60px</dimen>
+    <dimen name="status_icon_width" tools:ignore="PxUsage">88px</dimen>
+
+    <!-- idle_main_fragment -->
+    <dimen name="idle_icon_height" tools:ignore="PxUsage">164px</dimen>
+    <dimen name="idle_icon_width" tools:ignore="PxUsage">164px</dimen>
+
+    <dimen name="idle_time_margin_bottom_moto" tools:ignore="PxUsage">20px</dimen>
+    <dimen name="idle_time_margin_bottom_scarlet" tools:ignore="PxUsage">80px</dimen>
+    <dimen name="idle_time_margin_bottom_silver" tools:ignore="PxUsage">80px</dimen>
+    <dimen name="idle_time_margin_bottom_neon" tools:ignore="PxUsage">56px</dimen>
+    <dimen name="idle_time_margin_bottom_techno" tools:ignore="PxUsage">52px</dimen>
+
+    <dimen name="idle_time_margin_end_moto" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="idle_time_margin_end_scarlet" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="idle_time_margin_end_silver" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="idle_time_margin_end_neon" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="idle_time_margin_end_techno" tools:ignore="PxUsage">16px</dimen>
+    <!---->
+    <!-- values adjusted for flow_verticalStyle spread_inside, center_vertical -->
+    <dimen name="idle_date_bottom_guideline_moto" tools:ignore="PxUsage">288px</dimen>
+    <dimen name="idle_date_bottom_guideline_scarlet" tools:ignore="PxUsage">298px</dimen>
+    <dimen name="idle_date_bottom_guideline_silver" tools:ignore="PxUsage">298px</dimen>
+    <dimen name="idle_date_bottom_guideline_neon" tools:ignore="PxUsage">298px</dimen>
+    <dimen name="idle_date_bottom_guideline_techno" tools:ignore="PxUsage">308px</dimen>
+
+    <dimen name="idle_icon_space_horizontal_moto" tools:ignore="PxUsage">164px</dimen>
+    <dimen name="idle_icon_space_horizontal_scarlet" tools:ignore="PxUsage">100px</dimen>
+    <dimen name="idle_icon_space_horizontal_silver" tools:ignore="PxUsage">100px</dimen>
+    <dimen name="idle_icon_space_horizontal_neon" tools:ignore="PxUsage">104px</dimen>
+    <dimen name="idle_icon_space_horizontal_techno" tools:ignore="PxUsage">164px</dimen>
+
+    <dimen name="idle_icon_space_vertical_moto" tools:ignore="PxUsage">100px</dimen>
+    <dimen name="idle_icon_space_vertical_scarlet" tools:ignore="PxUsage">164px</dimen>
+    <dimen name="idle_icon_space_vertical_silver" tools:ignore="PxUsage">164px</dimen>
+    <dimen name="idle_icon_space_vertical_neon" tools:ignore="PxUsage">180px</dimen>
+    <dimen name="idle_icon_space_vertical_techno" tools:ignore="PxUsage">100px</dimen>
+
+    <dimen name="idle_main_bottom_guideline_moto" tools:ignore="PxUsage">224px</dimen>
+    <dimen name="idle_main_bottom_guideline_scarlet" tools:ignore="PxUsage">200px</dimen>
+    <dimen name="idle_main_bottom_guideline_silver" tools:ignore="PxUsage">184px</dimen>
+    <dimen name="idle_main_bottom_guideline_neon" tools:ignore="PxUsage">172px</dimen>
+    <dimen name="idle_main_bottom_guideline_techno" tools:ignore="PxUsage">208px</dimen>
+
+    <!-- values adjusted for flow_verticalStyle spread_inside, center_vertical -->
+    <dimen name="idle_main_top_guideline_moto" tools:ignore="PxUsage">96px</dimen>
+    <dimen name="idle_main_top_guideline_scarlet" tools:ignore="PxUsage">98px</dimen>
+    <dimen name="idle_main_top_guideline_silver" tools:ignore="PxUsage">98px</dimen>
+    <dimen name="idle_main_top_guideline_neon" tools:ignore="PxUsage">98px</dimen>
+    <dimen name="idle_main_top_guideline_techno" tools:ignore="PxUsage">116px</dimen>
+
+    <dimen name="idle_text_margin_horizontal_moto" tools:ignore="PxUsage">16px</dimen>
+    <dimen name="idle_text_margin_horizontal_scarlet" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="idle_text_margin_horizontal_silver" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="idle_text_margin_horizontal_neon" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="idle_text_margin_horizontal_techno" tools:ignore="PxUsage">16px</dimen>
+
+    <!-- dial_number_fragment -->
+    <dimen name="dialing_number_margin_bottom_moto" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="dialing_number_margin_bottom_scarlet" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="dialing_number_margin_bottom_silver" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="dialing_number_margin_bottom_neon" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="dialing_number_margin_bottom_techno" tools:ignore="PxUsage">4px</dimen>
+    <!---->
+    <dimen name="calling_frame_bottom_guideline_moto" tools:ignore="PxUsage">248px</dimen>
+    <dimen name="calling_frame_bottom_guideline_scarlet" tools:ignore="PxUsage">248px</dimen>
+    <dimen name="calling_frame_bottom_guideline_silver" tools:ignore="PxUsage">248px</dimen>
+    <dimen name="calling_frame_bottom_guideline_neon" tools:ignore="PxUsage">248px</dimen>
+    <dimen name="calling_frame_bottom_guideline_techno" tools:ignore="PxUsage">240px</dimen>
+
+    <dimen name="dialing_number_margin_horizontal_moto" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="dialing_number_margin_horizontal_scarlet" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="dialing_number_margin_horizontal_silver" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="dialing_number_margin_horizontal_neon" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="dialing_number_margin_horizontal_techno" tools:ignore="PxUsage">12px</dimen>
+
+    <!-- main_menu_grid_fragment -->
+    <dimen name="main_menu_grid_bg_margin_vertical" tools:ignore="PxUsage">4px</dimen>
+
+    <dimen name="main_menu_grid_left_guideline_moto" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_left_guideline_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_left_guideline_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_left_guideline_neon" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_left_guideline_techno" tools:ignore="PxUsage">220px</dimen>
+
+    <dimen name="main_menu_grid_margin_bottom_moto" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_margin_bottom_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_margin_bottom_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_margin_bottom_neon" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="main_menu_grid_margin_bottom_techno" tools:ignore="PxUsage">20px</dimen>
+
+    <dimen name="main_menu_grid_margin_horizontal_moto" tools:ignore="PxUsage">56px</dimen>
+    <dimen name="main_menu_grid_margin_horizontal_scarlet" tools:ignore="PxUsage">68px</dimen>
+    <dimen name="main_menu_grid_margin_horizontal_silver" tools:ignore="PxUsage">68px</dimen>
+    <dimen name="main_menu_grid_margin_horizontal_neon" tools:ignore="PxUsage">68px</dimen>
+    <dimen name="main_menu_grid_margin_horizontal_techno" tools:ignore="PxUsage">16px</dimen>
+
+    <dimen name="main_menu_grid_margin_top_moto" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="main_menu_grid_margin_top_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_margin_top_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_margin_top_neon" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_margin_top_techno" tools:ignore="PxUsage">0px</dimen>
+
+    <dimen name="main_menu_grid_titlebar_height_moto" tools:ignore="PxUsage">118px</dimen>
+    <dimen name="main_menu_grid_titlebar_height_scarlet" tools:ignore="PxUsage">138px</dimen>
+    <dimen name="main_menu_grid_titlebar_height_silver" tools:ignore="PxUsage">178px</dimen>
+    <dimen name="main_menu_grid_titlebar_height_neon" tools:ignore="PxUsage">138px</dimen>
+    <dimen name="main_menu_grid_titlebar_height_techno" tools:ignore="PxUsage">174px</dimen>
+
+    <dimen name="main_menu_grid_titlebar_left_width_moto" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="main_menu_grid_titlebar_left_width_scarlet" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="main_menu_grid_titlebar_left_width_silver" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="main_menu_grid_titlebar_left_width_neon" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="main_menu_grid_titlebar_left_width_techno" tools:ignore="PxUsage">220px</dimen>
+
+    <dimen name="main_menu_grid_titlebar_margin_horizontal_moto" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_titlebar_margin_horizontal_scarlet" tools:ignore="PxUsage">0px
+    </dimen>
+    <dimen name="main_menu_grid_titlebar_margin_horizontal_silver" tools:ignore="PxUsage">0px
+    </dimen>
+    <dimen name="main_menu_grid_titlebar_margin_horizontal_neon" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="main_menu_grid_titlebar_margin_horizontal_techno" tools:ignore="PxUsage">0px
+    </dimen>
+
+    <dimen name="main_menu_grid_title_top_guideline" tools:ignore="PxUsage">47px</dimen>
+
+    <!-- main_menu_grid_item -->
+    <dimen name="main_menu_grid_item_margin_vertical_moto" tools:ignore="PxUsage">14px</dimen>
+    <dimen name="main_menu_grid_item_margin_vertical_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_item_margin_vertical_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_item_margin_vertical_neon" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="main_menu_grid_item_margin_vertical_techno" tools:ignore="PxUsage">24px</dimen>
+
+    <!-- item_highlight_techno -->
+    <dimen name="item_highlight_techno_margin_start" tools:ignore="PxUsage">36px</dimen>
+    <dimen name="item_highlight_techno_margin_top" tools:ignore="PxUsage">16px</dimen>
+
+    <!-- sub_menu_grid_fragment -->
+    <dimen name="sub_menu_grid_margin_horizontal_moto" tools:ignore="PxUsage">44px</dimen>
+    <dimen name="sub_menu_grid_margin_horizontal_scarlet" tools:ignore="PxUsage">32px</dimen>
+    <dimen name="sub_menu_grid_margin_horizontal_silver" tools:ignore="PxUsage">48px</dimen>
+    <dimen name="sub_menu_grid_margin_horizontal_neon" tools:ignore="PxUsage">32px</dimen>
+    <dimen name="sub_menu_grid_margin_horizontal_techno" tools:ignore="PxUsage">52px</dimen>
+
+    <dimen name="sub_menu_grid_margin_top" tools:ignore="PxUsage">20px</dimen>
+    <dimen name="sub_menu_grid_titlebar_bottom_guideline" tools:ignore="PxUsage">394px</dimen>
+
+    <dimen name="sub_menu_grid_titlebar_height_moto" tools:ignore="PxUsage">104px</dimen>
+    <dimen name="sub_menu_grid_titlebar_height_scarlet" tools:ignore="PxUsage">128px</dimen>
+    <dimen name="sub_menu_grid_titlebar_height_silver" tools:ignore="PxUsage">132px</dimen>
+    <dimen name="sub_menu_grid_titlebar_height_neon" tools:ignore="PxUsage">132px</dimen>
+    <dimen name="sub_menu_grid_titlebar_height_techno" tools:ignore="PxUsage">172px</dimen>
+
+    <dimen name="sub_menu_grid_titlebar_margin_horizontal" tools:ignore="PxUsage">8px</dimen>
+
+    <!-- sub_menu_grid_item -->
+    <dimen name="sub_menu_grid_item_margin_vertical_moto" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="sub_menu_grid_item_margin_vertical_scarlet" tools:ignore="PxUsage">-4px</dimen>
+    <dimen name="sub_menu_grid_item_margin_vertical_silver" tools:ignore="PxUsage">-4px</dimen>
+    <dimen name="sub_menu_grid_item_margin_vertical_neon" tools:ignore="PxUsage">-4px</dimen>
+    <dimen name="sub_menu_grid_item_margin_vertical_techno" tools:ignore="PxUsage">8px</dimen>
+
+    <!-- grid_menu_item -->
+    <dimen name="grid_menu_item_height_moto" tools:ignore="PxUsage">180px</dimen>
+    <dimen name="grid_menu_item_height_scarlet" tools:ignore="PxUsage">188px</dimen>
+    <dimen name="grid_menu_item_height_silver" tools:ignore="PxUsage">188px</dimen>
+    <dimen name="grid_menu_item_height_neon" tools:ignore="PxUsage">188px</dimen>
+    <dimen name="grid_menu_item_height_techno" tools:ignore="PxUsage">148px</dimen>
+
+    <dimen name="grid_menu_item_width_moto" tools:ignore="PxUsage">180px</dimen>
+    <dimen name="grid_menu_item_width_scarlet" tools:ignore="PxUsage">188px</dimen>
+    <dimen name="grid_menu_item_width_silver" tools:ignore="PxUsage">188px</dimen>
+    <dimen name="grid_menu_item_width_neon" tools:ignore="PxUsage">188px</dimen>
+    <dimen name="grid_menu_item_width_techno" tools:ignore="PxUsage">148px</dimen>
+
+    <!-- isSingleRowGrid -->
+    <dimen name="single_row_grid_margin_top" tools:ignore="PxUsage">16px</dimen>
+    <dimen name="single_row_grid_titlebar_bottom_guideline" tools:ignore="PxUsage">578px</dimen>
+
+    <!-- isTwoColumnGrid -->
+    <dimen name="two_column_grid_margin_horizontal_moto" tools:ignore="PxUsage">48px</dimen>
+    <dimen name="two_column_grid_margin_horizontal_scarlet" tools:ignore="PxUsage">36px</dimen>
+    <dimen name="two_column_grid_margin_horizontal_silver" tools:ignore="PxUsage">52px</dimen>
+    <dimen name="two_column_grid_margin_horizontal_neon" tools:ignore="PxUsage">36px</dimen>
+    <dimen name="two_column_grid_margin_horizontal_techno" tools:ignore="PxUsage">56px</dimen>
+
+    <!-- image_menu_fragment -->
+    <dimen name="image_menu_start_guideline" tools:ignore="PxUsage">208px</dimen>
+    <dimen name="image_menu_bottom_guideline" tools:ignore="PxUsage">216px</dimen>
+    <dimen name="image_title_gap_horizontal" tools:ignore="PxUsage">8px</dimen>
+
+    <!-- dpad -->
+    <dimen name="dpad_bg_height" tools:ignore="PxUsage">184px</dimen>
+    <dimen name="dpad_bg_width" tools:ignore="PxUsage">184px</dimen>
+    <dimen name="dpad_button_gap_vertical" tools:ignore="PxUsage">80px</dimen>
+    <dimen name="dpad_button_height" tools:ignore="PxUsage">32px</dimen>
+    <dimen name="dpad_button_width" tools:ignore="PxUsage">44px</dimen>
+
+    <!-- item_checkmark_image -->
+    <dimen name="item_checkmark_image_height" tools:ignore="PxUsage">44px</dimen>
+    <dimen name="item_checkmark_image_width" tools:ignore="PxUsage">36px</dimen>
+
+    <!-- meter -->
+    <dimen name="meter_height" tools:ignore="PxUsage">40px</dimen>
+
+    <dimen name="meter_margin_horizontal_moto" tools:ignore="PxUsage">56px</dimen>
+    <dimen name="meter_margin_horizontal_scarlet" tools:ignore="PxUsage">72px</dimen>
+    <dimen name="meter_margin_horizontal_silver" tools:ignore="PxUsage">72px</dimen>
+    <dimen name="meter_margin_horizontal_neon" tools:ignore="PxUsage">72px</dimen>
+    <dimen name="meter_margin_horizontal_techno" tools:ignore="PxUsage">60px</dimen>
+
+    <!-- list_menu_fragment -->
+    <!-- subtract item margin / add negative item margin -->
+    <dimen name="list_menu_padding_bottom_moto" tools:ignore="PxUsage">2px</dimen>
+    <dimen name="list_menu_padding_bottom_scarlet" tools:ignore="PxUsage">18px</dimen>
+    <dimen name="list_menu_padding_bottom_silver" tools:ignore="PxUsage">18px</dimen>
+    <dimen name="list_menu_padding_bottom_neon" tools:ignore="PxUsage">18px</dimen>
+    <dimen name="list_menu_padding_bottom_techno" tools:ignore="PxUsage">14px</dimen>
+    <!-- subtract item margin / add negative item margin -->
+    <dimen name="list_menu_padding_top_moto" tools:ignore="PxUsage">2px</dimen>
+    <dimen name="list_menu_padding_top_scarlet" tools:ignore="PxUsage">10px</dimen>
+    <dimen name="list_menu_padding_top_silver" tools:ignore="PxUsage">10px</dimen>
+    <dimen name="list_menu_padding_top_neon" tools:ignore="PxUsage">10px</dimen>
+    <dimen name="list_menu_padding_top_techno" tools:ignore="PxUsage">14px</dimen>
+
+    <dimen name="list_menu_titlebar_gap_horizontal" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="list_menu_titlebar_height" tools:ignore="PxUsage">84px</dimen>
+    <dimen name="list_menu_top_guideline" tools:ignore="PxUsage">94px</dimen>
+
+    <!-- list_menu_item -->
+    <dimen name="list_menu_item_label_margin_start" tools:ignore="PxUsage">8px</dimen>
+
+    <!-- list_item -->
+    <dimen name="list_item_content_margin_start_moto" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="list_item_content_margin_start_scarlet" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="list_item_content_margin_start_silver" tools:ignore="PxUsage">20px</dimen>
+    <dimen name="list_item_content_margin_start_neon" tools:ignore="PxUsage">20px</dimen>
+    <dimen name="list_item_content_margin_start_techno" tools:ignore="PxUsage">12px</dimen>
+
+    <dimen name="list_item_height_moto" tools:ignore="PxUsage">76px</dimen>
+    <dimen name="list_item_height_scarlet" tools:ignore="PxUsage">92px</dimen>
+    <dimen name="list_item_height_silver" tools:ignore="PxUsage">92px</dimen>
+    <dimen name="list_item_height_neon" tools:ignore="PxUsage">92px</dimen>
+    <dimen name="list_item_height_techno" tools:ignore="PxUsage">92px</dimen>
+
+    <dimen name="list_item_margin_end_moto" tools:ignore="PxUsage">36px</dimen>
+    <dimen name="list_item_margin_end_scarlet" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="list_item_margin_end_silver" tools:ignore="PxUsage">28px</dimen>
+    <dimen name="list_item_margin_end_neon" tools:ignore="PxUsage">28px</dimen>
+    <dimen name="list_item_margin_end_techno" tools:ignore="PxUsage">28px</dimen>
+
+    <dimen name="list_item_margin_start_moto" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="list_item_margin_start_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="list_item_margin_start_silver" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="list_item_margin_start_neon" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="list_item_margin_start_techno" tools:ignore="PxUsage">0px</dimen>
+
+    <dimen name="list_item_margin_vertical_moto" tools:ignore="PxUsage">2px</dimen>
+    <dimen name="list_item_margin_vertical_scarlet" tools:ignore="PxUsage">-2px</dimen>
+    <dimen name="list_item_margin_vertical_silver" tools:ignore="PxUsage">-2px</dimen>
+    <dimen name="list_item_margin_vertical_neon" tools:ignore="PxUsage">-2px</dimen>
+    <dimen name="list_item_margin_vertical_techno" tools:ignore="PxUsage">-2px</dimen>
+
+    <!-- key_menu_item -->
+    <dimen name="key_menu_item_icon_margin_end_moto" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="key_menu_item_icon_margin_end_scarlet" tools:ignore="PxUsage">32px</dimen>
+    <dimen name="key_menu_item_icon_margin_end_silver" tools:ignore="PxUsage">28px</dimen>
+    <dimen name="key_menu_item_icon_margin_end_neon" tools:ignore="PxUsage">28px</dimen>
+    <dimen name="key_menu_item_icon_margin_end_techno" tools:ignore="PxUsage">20px</dimen>
+
+    <dimen name="key_menu_item_label_margin_start" tools:ignore="PxUsage">4px</dimen>
+
+    <!-- personalize_list_item -->
+    <dimen name="personalize_list_item_colon_padding_end" tools:ignore="PxUsage">16px</dimen>
+
+    <!-- overlay_menu_fragment -->
+    <dimen name="overlay_bg_side_width_moto" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="overlay_bg_side_width_scarlet" tools:ignore="PxUsage">20px</dimen>
+    <dimen name="overlay_bg_side_width_silver" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="overlay_bg_side_width_neon" tools:ignore="PxUsage">20px</dimen>
+    <dimen name="overlay_bg_side_width_techno" tools:ignore="PxUsage">12px</dimen>
+
+    <!-- subtract item margin / add negative item margin -->
+    <dimen name="overlay_menu_padding_top_moto" tools:ignore="PxUsage">6px</dimen>
+    <dimen name="overlay_menu_padding_top_scarlet" tools:ignore="PxUsage">6px</dimen>
+    <dimen name="overlay_menu_padding_top_silver" tools:ignore="PxUsage">10px</dimen>
+    <dimen name="overlay_menu_padding_top_neon" tools:ignore="PxUsage">6px</dimen>
+    <dimen name="overlay_menu_padding_top_techno" tools:ignore="PxUsage">-2px</dimen>
+
+    <dimen name="overlay_menu_titlebar_bottom_guideline_moto" tools:ignore="PxUsage">334px</dimen>
+    <dimen name="overlay_menu_titlebar_bottom_guideline_scarlet" tools:ignore="PxUsage">374px
+    </dimen>
+    <dimen name="overlay_menu_titlebar_bottom_guideline_silver" tools:ignore="PxUsage">374px</dimen>
+    <dimen name="overlay_menu_titlebar_bottom_guideline_neon" tools:ignore="PxUsage">374px</dimen>
+    <dimen name="overlay_menu_titlebar_bottom_guideline_techno" tools:ignore="PxUsage">350px</dimen>
+
+    <dimen name="overlay_scrollbar_margin_end_moto" tools:ignore="PxUsage">-4px</dimen>
+    <dimen name="overlay_scrollbar_margin_end_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="overlay_scrollbar_margin_end_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="overlay_scrollbar_margin_end_neon" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="overlay_scrollbar_margin_end_techno" tools:ignore="PxUsage">-8px</dimen>
+
+    <dimen name="overlay_titlebar_height_moto" tools:ignore="PxUsage">172px</dimen>
+    <dimen name="overlay_titlebar_height_scarlet" tools:ignore="PxUsage">184px</dimen>
+    <dimen name="overlay_titlebar_height_silver" tools:ignore="PxUsage">204px</dimen>
+    <dimen name="overlay_titlebar_height_neon" tools:ignore="PxUsage">184px</dimen>
+    <dimen name="overlay_titlebar_height_techno" tools:ignore="PxUsage">216px</dimen>
+
+    <dimen name="overlay_titlebar_margin_horizontal" tools:ignore="PxUsage">8px</dimen>
+
+    <dimen name="overlay_titlebar_left_width_moto" tools:ignore="PxUsage">172px</dimen>
+    <dimen name="overlay_titlebar_left_width_scarlet" tools:ignore="PxUsage">196px</dimen>
+    <dimen name="overlay_titlebar_left_width_silver" tools:ignore="PxUsage">180px</dimen>
+    <dimen name="overlay_titlebar_left_width_neon" tools:ignore="PxUsage">196px</dimen>
+    <dimen name="overlay_titlebar_left_width_techno" tools:ignore="PxUsage">172px</dimen>
+
+    <!-- overlay_item -->
+    <dimen name="overlay_item_content_margin_start_moto" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="overlay_item_content_margin_start_scarlet" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="overlay_item_content_margin_start_silver" tools:ignore="PxUsage">28px</dimen>
+    <dimen name="overlay_item_content_margin_start_neon" tools:ignore="PxUsage">16px</dimen>
+    <dimen name="overlay_item_content_margin_start_techno" tools:ignore="PxUsage">12px</dimen>
+
+    <dimen name="overlay_item_height_moto" tools:ignore="PxUsage">84px</dimen>
+    <dimen name="overlay_item_height_scarlet" tools:ignore="PxUsage">92px</dimen>
+    <dimen name="overlay_item_height_silver" tools:ignore="PxUsage">92px</dimen>
+    <dimen name="overlay_item_height_neon" tools:ignore="PxUsage">92px</dimen>
+    <dimen name="overlay_item_height_techno" tools:ignore="PxUsage">92px</dimen>
+
+    <dimen name="overlay_item_label_margin_start" tools:ignore="PxUsage">8px</dimen>
+
+    <!-- measure from right end of scrollbar -->
+    <dimen name="overlay_item_margin_end_moto" tools:ignore="PxUsage">36px</dimen>
+    <dimen name="overlay_item_margin_end_scarlet" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="overlay_item_margin_end_silver" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="overlay_item_margin_end_neon" tools:ignore="PxUsage">28px</dimen>
+    <dimen name="overlay_item_margin_end_techno" tools:ignore="PxUsage">28px</dimen>
+
+    <dimen name="overlay_item_margin_start_moto" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="overlay_item_margin_start_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="overlay_item_margin_start_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="overlay_item_margin_start_neon" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="overlay_item_margin_start_techno" tools:ignore="PxUsage">0px</dimen>
+
+    <dimen name="overlay_item_margin_vertical_moto" tools:ignore="PxUsage">-2px</dimen>
+    <dimen name="overlay_item_margin_vertical_scarlet" tools:ignore="PxUsage">-2px</dimen>
+    <dimen name="overlay_item_margin_vertical_silver" tools:ignore="PxUsage">-2px</dimen>
+    <dimen name="overlay_item_margin_vertical_neon" tools:ignore="PxUsage">-2px</dimen>
+    <dimen name="overlay_item_margin_vertical_techno" tools:ignore="PxUsage">2px</dimen>
+
+    <!-- personalize_overlay_item -->
+    <dimen name="personalize_overlay_item_label_margin_start" tools:ignore="PxUsage">4px</dimen>
+
+    <!-- toast_fragment -->
+    <dimen name="toast_bg_side_width_moto" tools:ignore="PxUsage">16px</dimen>
+    <dimen name="toast_bg_side_width_scarlet" tools:ignore="PxUsage">20px</dimen>
+    <dimen name="toast_bg_side_width_silver" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="toast_bg_side_width_neon" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="toast_bg_side_width_techno" tools:ignore="PxUsage">12px</dimen>
+
+    <dimen name="toast_bottom_height_moto" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="toast_bottom_height_scarlet" tools:ignore="PxUsage">100px</dimen>
+    <dimen name="toast_bottom_height_silver" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="toast_bottom_height_neon" tools:ignore="PxUsage">100px</dimen>
+    <dimen name="toast_bottom_height_techno" tools:ignore="PxUsage">84px</dimen>
+
+    <dimen name="toast_titlebar_height_moto" tools:ignore="PxUsage">168px</dimen>
+    <dimen name="toast_titlebar_height_scarlet" tools:ignore="PxUsage">208px</dimen>
+    <dimen name="toast_titlebar_height_silver" tools:ignore="PxUsage">208px</dimen>
+    <dimen name="toast_titlebar_height_neon" tools:ignore="PxUsage">208px</dimen>
+    <dimen name="toast_titlebar_height_techno" tools:ignore="PxUsage">216px</dimen>
+
+    <dimen name="toast_titlebar_left_width_moto" tools:ignore="PxUsage">164px</dimen>
+    <dimen name="toast_titlebar_left_width_scarlet" tools:ignore="PxUsage">204px</dimen>
+    <dimen name="toast_titlebar_left_width_silver" tools:ignore="PxUsage">204px</dimen>
+    <dimen name="toast_titlebar_left_width_neon" tools:ignore="PxUsage">204px</dimen>
+    <dimen name="toast_titlebar_left_width_techno" tools:ignore="PxUsage">180px</dimen>
+
+    <dimen name="toast_titlebar_margin_horizontal_moto" tools:ignore="PxUsage">40px</dimen>
+    <dimen name="toast_titlebar_margin_horizontal_scarlet" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="toast_titlebar_margin_horizontal_silver" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="toast_titlebar_margin_horizontal_neon" tools:ignore="PxUsage">8px</dimen>
+    <dimen name="toast_titlebar_margin_horizontal_techno" tools:ignore="PxUsage">8px</dimen>
+
+    <!-- notification_toast_fragment -->
+    <dimen name="notification_toast_bottom_guideline_moto" tools:ignore="PxUsage">284px</dimen>
+    <dimen name="notification_toast_bottom_guideline_scarlet" tools:ignore="PxUsage">192px</dimen>
+    <dimen name="notification_toast_bottom_guideline_silver" tools:ignore="PxUsage">288px</dimen>
+    <dimen name="notification_toast_bottom_guideline_neon" tools:ignore="PxUsage">192px</dimen>
+    <dimen name="notification_toast_bottom_guideline_techno" tools:ignore="PxUsage">188px</dimen>
+
+    <dimen name="notification_toast_text_line_spacing_extra" tools:ignore="PxUsage">20px</dimen>
+
+    <dimen name="notification_toast_top_guideline_moto" tools:ignore="PxUsage">282px</dimen>
+    <dimen name="notification_toast_top_guideline_scarlet" tools:ignore="PxUsage">226px</dimen>
+    <dimen name="notification_toast_top_guideline_silver" tools:ignore="PxUsage">226px</dimen>
+    <dimen name="notification_toast_top_guideline_neon" tools:ignore="PxUsage">226px</dimen>
+    <dimen name="notification_toast_top_guideline_techno" tools:ignore="PxUsage">254px</dimen>
+
+    <!-- personalize_toast_fragment -->
+    <dimen name="personalize_toast_bottom_guideline_moto" tools:ignore="PxUsage">244px</dimen>
+    <dimen name="personalize_toast_bottom_guideline_scarlet" tools:ignore="PxUsage">152px</dimen>
+    <dimen name="personalize_toast_bottom_guideline_silver" tools:ignore="PxUsage">248px</dimen>
+    <dimen name="personalize_toast_bottom_guideline_neon" tools:ignore="PxUsage">152px</dimen>
+    <dimen name="personalize_toast_bottom_guideline_techno" tools:ignore="PxUsage">148px</dimen>
+
+    <dimen name="personalize_toast_top_guideline_moto" tools:ignore="PxUsage">242px</dimen>
+    <dimen name="personalize_toast_top_guideline_scarlet" tools:ignore="PxUsage">186px</dimen>
+    <dimen name="personalize_toast_top_guideline_silver" tools:ignore="PxUsage">186px</dimen>
+    <dimen name="personalize_toast_top_guideline_neon" tools:ignore="PxUsage">186px</dimen>
+    <dimen name="personalize_toast_top_guideline_techno" tools:ignore="PxUsage">214px</dimen>
+
+    <dimen name="personalize_toast_value_gap_horizontal" tools:ignore="PxUsage">8px</dimen>
+
+    <!-- analog_clock -->
+    <dimen name="analog_clock_face_height_moto" tools:ignore="PxUsage">156px</dimen>
+    <dimen name="analog_clock_face_height_scarlet" tools:ignore="PxUsage">192px</dimen>
+    <dimen name="analog_clock_face_height_silver" tools:ignore="PxUsage">200px</dimen>
+    <dimen name="analog_clock_face_height_neon" tools:ignore="PxUsage">216px</dimen>
+    <dimen name="analog_clock_face_height_techno" tools:ignore="PxUsage">260px</dimen>
+
+    <dimen name="analog_clock_face_width_moto" tools:ignore="PxUsage">156px</dimen>
+    <dimen name="analog_clock_face_width_scarlet" tools:ignore="PxUsage">192px</dimen>
+    <dimen name="analog_clock_face_width_silver" tools:ignore="PxUsage">200px</dimen>
+    <dimen name="analog_clock_face_width_neon" tools:ignore="PxUsage">220px</dimen>
+    <dimen name="analog_clock_face_width_techno" tools:ignore="PxUsage">200px</dimen>
+
+    <dimen name="analog_clock_hand_width" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="analog_clock_hour_hand_length" tools:ignore="PxUsage">48px</dimen>
+
+    <dimen name="analog_clock_margin_bottom_moto" tools:ignore="PxUsage">16px</dimen>
+    <dimen name="analog_clock_margin_bottom_scarlet" tools:ignore="PxUsage">36px</dimen>
+    <dimen name="analog_clock_margin_bottom_silver" tools:ignore="PxUsage">32px</dimen>
+    <dimen name="analog_clock_margin_bottom_neon" tools:ignore="PxUsage">20px</dimen>
+    <dimen name="analog_clock_margin_bottom_techno" tools:ignore="PxUsage">124px</dimen>
+
+    <dimen name="analog_clock_margin_end_moto" tools:ignore="PxUsage">16px</dimen>
+    <dimen name="analog_clock_margin_end_scarlet" tools:ignore="PxUsage">48px</dimen>
+    <dimen name="analog_clock_margin_end_silver" tools:ignore="PxUsage">20px</dimen>
+    <dimen name="analog_clock_margin_end_neon" tools:ignore="PxUsage">32px</dimen>
+    <dimen name="analog_clock_margin_end_techno" tools:ignore="PxUsage">0px</dimen>
+
+    <dimen name="analog_clock_minute_hand_length" tools:ignore="PxUsage">72px</dimen>
+
+    <!-- cursor -->
+    <dimen name="cursor_width" tools:ignore="PxUsage">4px</dimen>
+
+    <!-- icon -->
+    <dimen name="icon_height" tools:ignore="PxUsage">132px</dimen>
+
+    <dimen name="icon_overlay_margin_bottom_moto" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_overlay_margin_bottom_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_overlay_margin_bottom_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_overlay_margin_bottom_neon" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_overlay_margin_bottom_techno" tools:ignore="PxUsage">44px</dimen>
+
+    <dimen name="icon_overlay_margin_top_moto" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_overlay_margin_top_scarlet" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="icon_overlay_margin_top_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_overlay_margin_top_neon" tools:ignore="PxUsage">28px</dimen>
+    <dimen name="icon_overlay_margin_top_techno" tools:ignore="PxUsage">0px</dimen>
+
+    <dimen name="icon_toast_margin_bottom_moto" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_toast_margin_bottom_scarlet" tools:ignore="PxUsage">12px</dimen>
+    <dimen name="icon_toast_margin_bottom_silver" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="icon_toast_margin_bottom_neon" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="icon_toast_margin_bottom_techno" tools:ignore="PxUsage">44px</dimen>
+
+    <dimen name="icon_toast_margin_top_moto" tools:ignore="PxUsage">4px</dimen>
+    <dimen name="icon_toast_margin_top_scarlet" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_toast_margin_top_silver" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_toast_margin_top_neon" tools:ignore="PxUsage">0px</dimen>
+    <dimen name="icon_toast_margin_top_techno" tools:ignore="PxUsage">0px</dimen>
+
+    <dimen name="icon_width" tools:ignore="PxUsage">132px</dimen>
+
+    <!-- icon_small -->
+    <dimen name="icon_small_height" tools:ignore="PxUsage">60px</dimen>
+    <dimen name="icon_small_width" tools:ignore="PxUsage">60px</dimen>
+
+    <!-- scrollbar -->
+    <dimen name="scrollbar_width_moto" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="scrollbar_width_scarlet" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="scrollbar_width_silver" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="scrollbar_width_neon" tools:ignore="PxUsage">24px</dimen>
+    <dimen name="scrollbar_width_techno" tools:ignore="PxUsage">28px</dimen>
+
+    <!-- textBorderWidth -->
+    <dimen name="text_border_width" tools:ignore="PxUsage">8px</dimen> <!--5px</dimen>-->
+
+    <!-- textSize -->
+    <dimen name="text_size_dialing_number" tools:ignore="PxUsage">96px</dimen>
+    <dimen name="text_size_normal" tools:ignore="PxUsage">60px</dimen> <!--56px</dimen>-->
+
+    <!-- underlineHeight -->
+    <dimen name="underline_height" tools:ignore="PxUsage">4px</dimen>
+</resources>

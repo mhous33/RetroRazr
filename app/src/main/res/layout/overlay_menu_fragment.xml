@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@{skinManager.currentSkin.backgroundTransparent}"
+        tools:background="@color/background_transparent_moto">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/overlay_menu_titlebar_bottom_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_begin="@{skinManager.currentSkin.overlayMenuTitlebarBottomGuideline}"
+            tools:layout_constraintGuide_begin="@dimen/overlay_menu_titlebar_bottom_guideline_moto" />
+
+        <ImageView
+            android:id="@+id/overlay_menu_titlebar_left"
+            android:layout_width="@{skinManager.currentSkin.overlayTitlebarLeftWidth,default=@dimen/overlay_titlebar_left_width_moto}"
+            android:layout_height="@{skinManager.currentSkin.overlayTitlebarHeight,default=@dimen/overlay_titlebar_height_moto}"
+            android:layout_marginStart="@dimen/overlay_titlebar_margin_horizontal"
+            android:background="@{skinManager.currentSkin.overlayTitlebarLeft}"
+            app:layout_constraintBottom_toBottomOf="@+id/overlay_menu_titlebar_bottom_guideline"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:background="@drawable/overlay_titlebar_left_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/overlay_menu_titlebar_right"
+            android:layout_width="@{skinManager.currentSkin.overlayBgSideWidth,default=@dimen/overlay_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@dimen/overlay_titlebar_margin_horizontal"
+            android:background="@{skinManager.currentSkin.overlayTitlebarRight}"
+            app:layout_constraintBottom_toBottomOf="@+id/overlay_menu_titlebar_left"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/overlay_menu_titlebar_left"
+            tools:background="@drawable/overlay_titlebar_right_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/overlay_menu_titlebar_center"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.overlayTitlebarCenter}"
+            app:layout_constraintBottom_toBottomOf="@+id/overlay_menu_titlebar_left"
+            app:layout_constraintEnd_toStartOf="@+id/overlay_menu_titlebar_right"
+            app:layout_constraintStart_toEndOf="@+id/overlay_menu_titlebar_left"
+            app:layout_constraintTop_toTopOf="@+id/overlay_menu_titlebar_left"
+            tools:background="@drawable/overlay_titlebar_center_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/overlay_menu_icon"
+            android:layout_width="@dimen/icon_width"
+            android:layout_height="@dimen/icon_height"
+            android:layout_marginTop="@{skinManager.currentSkin.iconOverlayMarginTop}"
+            android:layout_marginBottom="@{skinManager.currentSkin.iconOverlayMarginBottom}"
+            app:layout_constraintBottom_toBottomOf="@+id/overlay_menu_titlebar_left"
+            app:layout_constraintEnd_toEndOf="@+id/overlay_menu_titlebar_left"
+            app:layout_constraintStart_toStartOf="@+id/overlay_menu_titlebar_left"
+            app:layout_constraintTop_toTopOf="@+id/overlay_menu_titlebar_left"
+            tools:ignore="ContentDescription"
+            tools:layout_marginBottom="@dimen/icon_overlay_margin_bottom_moto"
+            tools:layout_marginTop="@dimen/icon_overlay_margin_top_moto"
+            tools:src="@drawable/icon_settings" />
+
+        <ImageView
+            android:id="@+id/overlay_menu_bg_left"
+            android:layout_width="@{skinManager.currentSkin.overlayBgSideWidth,default=@dimen/overlay_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.overlayBgLeft}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/overlay_menu_titlebar_left"
+            app:layout_constraintTop_toBottomOf="@+id/overlay_menu_titlebar_left"
+            tools:background="@drawable/overlay_bg_left_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/overlay_menu_bg_right"
+            android:layout_width="@{skinManager.currentSkin.overlayBgSideWidth,default=@dimen/overlay_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.overlayBgRight}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/overlay_menu_titlebar_right"
+            app:layout_constraintTop_toBottomOf="@+id/overlay_menu_titlebar_right"
+            tools:background="@drawable/overlay_bg_right_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/overlay_menu_bg_center"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.overlayMenuBgCenter}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/overlay_menu_bg_right"
+            app:layout_constraintStart_toEndOf="@+id/overlay_menu_bg_left"
+            app:layout_constraintTop_toBottomOf="@+id/overlay_menu_titlebar_left"
+            tools:background="@drawable/overlay_menu_bg_center_moto"
+            tools:ignore="ContentDescription" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/overlay_menu_title_container"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="@+id/overlay_menu_titlebar_left"
+            app:layout_constraintEnd_toEndOf="@+id/overlay_menu_titlebar_right"
+            app:layout_constraintStart_toEndOf="@+id/overlay_menu_icon"
+            app:layout_constraintTop_toTopOf="@+id/overlay_menu_titlebar_left">
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/overlay_menu_title_border"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText.Center.Border"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextOverlayBorder}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/title_text_overlay_border_moto" />
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/overlay_menu_title"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText.Center"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextOverlay}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/title_text_overlay_moto" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageView
+            android:id="@+id/overlay_menu_scrollbar"
+            android:layout_width="@{skinManager.currentSkin.scrollbarWidth,default=@dimen/scrollbar_width_moto}"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@{skinManager.currentSkin.overlayScrollbarMarginEnd}"
+            android:background="@{skinManager.currentSkin.scrollbarTrack}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/overlay_menu_bg_center"
+            app:layout_constraintTop_toBottomOf="@+id/overlay_menu_titlebar_right"
+            app:scrollbarTrackVisibility="@{context.resources.getBoolean(skinManager.currentSkin.scrollbarTrackAlwaysVisible)}"
+            app:targetRecyclerView="@{overlayMenu}"
+            tools:background="@drawable/scrollbar_track_moto"
+            tools:ignore="ContentDescription"
+            tools:layout_marginEnd="@dimen/overlay_scrollbar_margin_end_moto" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/overlay_menu"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@{skinManager.currentSkin.overlayScrollbarMarginEnd}"
+            android:paddingTop="@{skinManager.currentSkin.overlayMenuPaddingTop}"
+            android:scrollbarSize="@{skinManager.currentSkin.scrollbarWidth}"
+            android:scrollbarThumbVertical="@{skinManager.currentSkin.scrollbarThumb}"
+            android:theme="@style/Scrollbar"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/overlay_menu_bg_center"
+            app:layout_constraintStart_toStartOf="@+id/overlay_menu_bg_center"
+            app:layout_constraintTop_toBottomOf="@+id/overlay_menu_titlebar_left"
+            tools:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:layout_marginEnd="@dimen/overlay_scrollbar_margin_end_moto"
+            tools:listitem="@layout/overlay_menu_item"
+            tools:paddingTop="@dimen/overlay_menu_padding_top_moto"
+            tools:scrollbarSize="@dimen/scrollbar_width_moto"
+            tools:scrollbarThumbVertical="@drawable/scrollbar_thumb_moto" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

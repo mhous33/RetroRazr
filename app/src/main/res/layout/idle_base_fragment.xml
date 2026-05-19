@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <import type="android.view.Gravity" />
+
+        <variable
+            name="softKeysViewModel"
+            type="com.mhous33.retrorazr.app.viewmodel.SoftKeysViewModel" />
+
+        <variable
+            name="statusBarViewModel"
+            type="com.mhous33.retrorazr.app.viewmodel.StatusBarViewModel" />
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/idle_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@{skinManager.currentSkin.backgroundColor}">
+
+        <!-- (15 * 4) + 30 -->
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/status_bar_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_begin="@dimen/status_bar_height" />
+
+        <ImageView
+            android:id="@+id/wallpaper"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@{skinManager.currentWallpaperDrawable}"
+            tools:background="@drawable/wp_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/signal_icon"
+            android:layout_width="@dimen/status_icon_width"
+            android:layout_height="@dimen/status_icon_height"
+            android:outlineProvider="none"
+            app:layout_constraintBottom_toBottomOf="@+id/status_bar_guideline"
+            app:layout_constraintStart_toStartOf="parent"
+            app:srcCompat="@{statusBarViewModel.signalIcon}"
+            tools:ignore="ContentDescription"
+            tools:src="@drawable/status_signal_full" />
+
+        <ImageView
+            android:id="@+id/battery_charging_icon"
+            android:layout_width="@dimen/status_icon_width"
+            android:layout_height="@dimen/status_icon_height"
+            android:outlineProvider="none"
+            app:layout_constraintBottom_toBottomOf="@+id/status_bar_guideline"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:srcCompat="@{statusBarViewModel.batteryChargingIcon}"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/battery_icon"
+            android:layout_width="@dimen/status_icon_width"
+            android:layout_height="@dimen/status_icon_height"
+            android:outlineProvider="none"
+            app:chargingAnimation="@{statusBarViewModel.chargeState}"
+            app:layout_constraintBottom_toBottomOf="@+id/status_bar_guideline"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:srcCompat="@{statusBarViewModel.batteryIcon}"
+            tools:ignore="ContentDescription"
+            tools:src="@drawable/status_battery_full" />
+
+        <ImageView
+            android:id="@+id/gprs_icon"
+            android:layout_width="@dimen/gprs_icon_width"
+            android:layout_height="@dimen/status_icon_height"
+            android:outlineProvider="none"
+            app:layout_constraintBottom_toBottomOf="@+id/status_bar_guideline"
+            app:layout_constraintStart_toEndOf="@+id/signal_icon"
+            app:srcCompat="@drawable/status_gprs"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/bluetooth_icon"
+            android:layout_width="@dimen/bluetooth_icon_width"
+            android:layout_height="@dimen/status_icon_height"
+            android:outlineProvider="none"
+            android:visibility="@{statusBarViewModel.bluetoothEnabled ? View.VISIBLE : View.GONE}"
+            app:layout_constraintBottom_toBottomOf="@+id/status_bar_guideline"
+            app:layout_constraintStart_toEndOf="@+id/gprs_icon"
+            app:srcCompat="@drawable/status_bluetooth"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/ring_style_icon"
+            android:layout_width="@dimen/ring_style_icon_width"
+            android:layout_height="@dimen/status_icon_height"
+            android:outlineProvider="none"
+            app:layout_constraintBottom_toBottomOf="@+id/status_bar_guideline"
+            app:layout_constraintEnd_toStartOf="@+id/battery_icon"
+            app:srcCompat="@{statusBarViewModel.ringStyleIcon}"
+            tools:ignore="ContentDescription"
+            tools:src="@drawable/status_ringstyle_vibe_then_ring" />
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/idle_body_content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="@color/colorTransparent"
+            app:layout_constraintBottom_toTopOf="@+id/soft_key_bar"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.mhous33.retrorazr.app.view.SoftKeyBar
+            android:id="@+id/soft_key_bar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/idle_soft_key_bar_height"
+            android:background="@{skinManager.currentSkin.softKeyBarBg}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:background="@drawable/soft_key_bar_bg_moto">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/left_action_container"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="@{skinManager.currentSkin.idleSoftKeyBarTextMargin}"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/center_action"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:layout_marginStart="@dimen/idle_soft_key_bar_text_margin_moto">
+
+                <com.mhous33.retrorazr.app.view.BorderedTextView
+                    android:id="@+id/left_action_border"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="@{context.resources.getBoolean(skinManager.currentSkin.softKeysCentered) ? Gravity.CENTER : Gravity.START|Gravity.CENTER_VERTICAL}"
+                    android:text="@{softKeysViewModel.leftSoftKeyText}"
+                    android:theme="@style/RazrText.Border"
+                    app:razrTextColor="@{skinManager.currentSkin.softKeyBorder}"
+                    tools:gravity="start"
+                    tools:ignore="RtlHardcoded"
+                    tools:text="@string/action_recent_calls"
+                    tools:textColor="@color/soft_key_border_moto" />
+
+                <com.mhous33.retrorazr.app.view.BorderedTextView
+                    android:id="@+id/left_action"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="@{context.resources.getBoolean(skinManager.currentSkin.softKeysCentered) ? Gravity.CENTER : Gravity.START|Gravity.CENTER_VERTICAL}"
+                    android:text="@{softKeysViewModel.leftSoftKeyText}"
+                    android:theme="@style/RazrText"
+                    app:razrTextColorStateList="@{skinManager.currentSkin.softKeyColor}"
+                    tools:gravity="start"
+                    tools:ignore="RtlHardcoded"
+                    tools:text="@string/action_recent_calls"
+                    tools:textColor="@color/soft_key_color_moto" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <ImageView
+                android:id="@+id/center_action"
+                android:layout_width="@dimen/idle_soft_key_center_width"
+                android:layout_height="@dimen/idle_soft_key_center_height"
+                android:background="@{skinManager.currentSkin.centerSoftKeyIcon}"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:background="@drawable/center_soft_key_icon_moto"
+                tools:ignore="ContentDescription" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/right_action_container"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginEnd="@{skinManager.currentSkin.idleSoftKeyBarTextMargin}"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/center_action"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:layout_marginEnd="@dimen/idle_soft_key_bar_text_margin_moto">
+
+                <com.mhous33.retrorazr.app.view.BorderedTextView
+                    android:id="@+id/right_action_border"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="@{context.resources.getBoolean(skinManager.currentSkin.softKeysCentered) ? Gravity.CENTER : Gravity.END|Gravity.CENTER_VERTICAL}"
+                    android:text="@{softKeysViewModel.rightSoftKeyText}"
+                    android:theme="@style/RazrText.Border"
+                    app:razrTextColor="@{skinManager.currentSkin.softKeyBorder}"
+                    tools:gravity="end"
+                    tools:ignore="RtlHardcoded"
+                    tools:text="@string/action_messages"
+                    tools:textColor="@color/soft_key_border_moto" />
+
+                <com.mhous33.retrorazr.app.view.BorderedTextView
+                    android:id="@+id/right_action"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="@{context.resources.getBoolean(skinManager.currentSkin.softKeysCentered) ? Gravity.CENTER : Gravity.END|Gravity.CENTER_VERTICAL}"
+                    android:text="@{softKeysViewModel.rightSoftKeyText}"
+                    android:theme="@style/RazrText"
+                    app:razrTextColorStateList="@{skinManager.currentSkin.softKeyColor}"
+                    tools:gravity="end"
+                    tools:ignore="RtlHardcoded"
+                    tools:text="@string/action_messages"
+                    tools:textColor="@color/soft_key_color_moto" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.mhous33.retrorazr.app.view.SoftKeyBar>
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/toast_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

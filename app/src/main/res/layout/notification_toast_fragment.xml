@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@{skinManager.currentSkin.backgroundTransparent}"
+        tools:background="@color/background_transparent_moto">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/notification_toast_bottom_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_end="@{skinManager.currentSkin.notificationToastBottomGuideline}"
+            tools:layout_constraintGuide_end="@dimen/notification_toast_bottom_guideline_moto" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/notification_toast_top_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_begin="@{skinManager.currentSkin.notificationToastTopGuideline}"
+            tools:layout_constraintGuide_begin="@dimen/notification_toast_top_guideline_moto" />
+
+        <ImageView
+            android:id="@+id/notification_toast_titlebar_left"
+            android:layout_width="@{skinManager.currentSkin.toastTitlebarLeftWidth,default=@dimen/toast_titlebar_left_width_moto}"
+            android:layout_height="@{skinManager.currentSkin.toastTitlebarHeight,default=@dimen/toast_titlebar_height_moto}"
+            android:layout_marginStart="@{skinManager.currentSkin.toastTitlebarMarginHorizontal}"
+            android:background="@{skinManager.currentSkin.toastTitlebarLeft}"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/notification_toast_top_guideline"
+            tools:background="@drawable/toast_titlebar_left_moto"
+            tools:ignore="ContentDescription"
+            tools:layout_marginStart="@dimen/toast_titlebar_margin_horizontal_moto" />
+
+        <ImageView
+            android:id="@+id/notification_toast_titlebar_right"
+            android:layout_width="@{skinManager.currentSkin.toastBgSideWidth,default=@dimen/toast_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@{skinManager.currentSkin.toastTitlebarMarginHorizontal}"
+            android:background="@{skinManager.currentSkin.toastTitlebarRight}"
+            app:layout_constraintBottom_toBottomOf="@+id/notification_toast_titlebar_left"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/notification_toast_titlebar_left"
+            tools:background="@drawable/toast_titlebar_right_moto"
+            tools:ignore="ContentDescription"
+            tools:layout_marginEnd="@dimen/toast_titlebar_margin_horizontal_moto" />
+
+        <ImageView
+            android:id="@+id/notification_toast_titlebar_center"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.toastTitlebarCenter}"
+            app:layout_constraintBottom_toBottomOf="@+id/notification_toast_titlebar_left"
+            app:layout_constraintEnd_toStartOf="@+id/notification_toast_titlebar_right"
+            app:layout_constraintStart_toEndOf="@+id/notification_toast_titlebar_left"
+            app:layout_constraintTop_toTopOf="@+id/notification_toast_titlebar_left"
+            tools:background="@drawable/toast_titlebar_center_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/notification_toast_icon"
+            android:layout_width="@dimen/icon_width"
+            android:layout_height="@dimen/icon_height"
+            android:layout_marginTop="@{skinManager.currentSkin.iconToastMarginTop}"
+            android:layout_marginBottom="@{skinManager.currentSkin.iconToastMarginBottom}"
+            app:layout_constraintBottom_toBottomOf="@+id/notification_toast_titlebar_left"
+            app:layout_constraintEnd_toEndOf="@+id/notification_toast_titlebar_left"
+            app:layout_constraintStart_toStartOf="@+id/notification_toast_titlebar_left"
+            app:layout_constraintTop_toTopOf="@+id/notification_toast_titlebar_left"
+            tools:ignore="ContentDescription"
+            tools:layout_marginBottom="@dimen/icon_toast_margin_bottom_moto"
+            tools:layout_marginTop="@dimen/icon_toast_margin_top_moto"
+            tools:src="@drawable/icon_toast_info" />
+
+        <ImageView
+            android:id="@+id/notification_toast_bg_left"
+            android:layout_width="@{skinManager.currentSkin.toastBgSideWidth,default=@dimen/toast_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.toastBgLeft}"
+            app:layout_constraintBottom_toTopOf="@+id/notification_toast_bottom"
+            app:layout_constraintStart_toStartOf="@+id/notification_toast_titlebar_left"
+            app:layout_constraintTop_toBottomOf="@+id/notification_toast_titlebar_left"
+            tools:background="@drawable/toast_bg_left_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/notification_toast_bg_right"
+            android:layout_width="@{skinManager.currentSkin.toastBgSideWidth,default=@dimen/toast_bg_side_width_moto}"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.toastBgRight}"
+            app:layout_constraintBottom_toTopOf="@+id/notification_toast_bottom"
+            app:layout_constraintEnd_toEndOf="@+id/notification_toast_titlebar_right"
+            app:layout_constraintTop_toBottomOf="@+id/notification_toast_titlebar_right"
+            tools:background="@drawable/toast_bg_right_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/notification_toast_bg_center"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@{skinManager.currentSkin.notificationToastBgCenter}"
+            app:layout_constraintBottom_toTopOf="@+id/notification_toast_bottom"
+            app:layout_constraintEnd_toStartOf="@+id/notification_toast_bg_right"
+            app:layout_constraintStart_toEndOf="@+id/notification_toast_bg_left"
+            app:layout_constraintTop_toBottomOf="@+id/notification_toast_titlebar_left"
+            tools:background="@drawable/notification_toast_bg_center_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/notification_toast_bottom"
+            android:layout_width="0dp"
+            android:layout_height="@{skinManager.currentSkin.toastBottomHeight,default=@dimen/toast_bottom_height_moto}"
+            android:background="@{skinManager.currentSkin.toastBottom}"
+            app:layout_constraintBottom_toBottomOf="@+id/notification_toast_bottom_guideline"
+            app:layout_constraintEnd_toEndOf="@+id/notification_toast_titlebar_right"
+            app:layout_constraintStart_toStartOf="@+id/notification_toast_titlebar_left"
+            tools:background="@drawable/toast_bottom_moto"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/notification_toast_text"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:lineSpacingExtra="@dimen/notification_toast_text_line_spacing_extra"
+            android:maxLines="2"
+            android:theme="@style/RazrText.Center"
+            app:layout_constraintBottom_toBottomOf="@+id/notification_toast_bg_center"
+            app:layout_constraintEnd_toEndOf="@+id/notification_toast_bg_center"
+            app:layout_constraintStart_toStartOf="@+id/notification_toast_bg_center"
+            app:layout_constraintTop_toTopOf="@+id/notification_toast_bg_center"
+            app:razrTextColor="@{skinManager.currentSkin.toastText}"
+            tools:text="@string/string_tools_text"
+            tools:textColor="@color/toast_text_moto" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

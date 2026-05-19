@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="@{skinManager.currentSkin.listItemHeight,default=@dimen/list_item_height_moto}"
+        android:layout_marginStart="@{skinManager.currentSkin.listItemMarginStart}"
+        android:layout_marginTop="@{skinManager.currentSkin.listItemMarginVertical}"
+        android:layout_marginEnd="@{skinManager.currentSkin.listItemMarginEnd}"
+        android:layout_marginBottom="@{skinManager.currentSkin.listItemMarginVertical}"
+        tools:layout_marginEnd="@dimen/list_item_margin_end_moto"
+        tools:layout_marginStart="@dimen/list_item_margin_start_moto"
+        tools:layout_marginVertical="@dimen/list_item_margin_vertical_moto">
+
+        <ImageView
+            android:id="@+id/list_menu_item_highlight"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@{skinManager.currentSkin.listMenuItemHighlight}"
+            tools:background="@drawable/list_menu_item_highlight_moto"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/list_menu_item_icon"
+            android:layout_width="@dimen/icon_small_width"
+            android:layout_height="@dimen/icon_small_height"
+            android:layout_marginStart="@{skinManager.currentSkin.listItemContentMarginStart}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription"
+            tools:layout_marginStart="@dimen/list_item_content_margin_start_moto"
+            tools:src="@mipmap/ic_launcher_retromoto" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/list_menu_item_label_container"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/list_menu_item_label_margin_start"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/list_menu_item_icon">
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/list_menu_item_label_border"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText.Border"
+                app:razrTextColorStateList="@{skinManager.currentSkin.menuTextBorderColor}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/menu_text_border_color_moto" />
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/list_menu_item_label"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText"
+                app:razrTextColorStateList="@{skinManager.currentSkin.menuTextColor}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/menu_text_color_moto" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+
+        <variable
+            name="currentItem"
+            type="com.mhous33.retrorazr.app.model.MenuItem" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@{skinManager.currentSkin.backgroundTransparent}"
+        tools:background="@color/background_transparent_moto">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/main_menu_grid_left_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintGuide_begin="@{skinManager.currentSkin.mainMenuGridLeftGuideline}"
+            tools:layout_constraintGuide_begin="@dimen/main_menu_grid_left_guideline_moto" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/main_menu_grid_title_top_guideline"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_begin="@dimen/main_menu_grid_title_top_guideline" />
+
+        <ImageView
+            android:id="@+id/main_menu_grid_titlebar_left"
+            android:layout_width="@{skinManager.currentSkin.mainMenuGridTitlebarLeftWidth,default=@dimen/main_menu_grid_titlebar_left_width_moto}"
+            android:layout_height="@{skinManager.currentSkin.mainMenuGridTitlebarHeight,default=@dimen/main_menu_grid_titlebar_height_moto}"
+            android:layout_marginStart="@{skinManager.currentSkin.mainMenuGridTitlebarMarginHorizontal}"
+            android:background="@{skinManager.currentSkin.mainMenuTitlebarLeft}"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:background="@drawable/main_menu_titlebar_left_moto"
+            tools:ignore="ContentDescription"
+            tools:layout_marginStart="@dimen/main_menu_grid_titlebar_margin_horizontal_moto" />
+
+        <ImageView
+            android:id="@+id/main_menu_grid_titlebar_right"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@{skinManager.currentSkin.mainMenuGridTitlebarMarginHorizontal}"
+            android:background="@{skinManager.currentSkin.mainMenuTitlebarRight}"
+            app:layout_constraintBottom_toBottomOf="@+id/main_menu_grid_titlebar_left"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/main_menu_grid_titlebar_left"
+            app:layout_constraintTop_toTopOf="@+id/main_menu_grid_titlebar_left"
+            tools:background="@drawable/main_menu_titlebar_right_moto"
+            tools:ignore="ContentDescription"
+            tools:layout_marginEnd="@dimen/main_menu_grid_titlebar_margin_horizontal_moto" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/main_menu_grid_title_container"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="@+id/main_menu_grid_titlebar_left"
+            app:layout_constraintTop_toTopOf="@+id/main_menu_grid_title_top_guideline">
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/main_menu_grid_title_border"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText.Center.Border"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextMainMenuBorder}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/title_text_main_menu_border_moto" />
+
+            <com.mhous33.retrorazr.app.view.BorderedTextView
+                android:id="@+id/main_menu_grid_title"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:theme="@style/RazrText.Center"
+                app:razrTextColor="@{skinManager.currentSkin.titleTextMainMenu}"
+                tools:text="@string/string_tools_text"
+                tools:textColor="@color/title_text_main_menu_moto" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageView
+            android:id="@+id/main_menu_grid_bg"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginVertical="@dimen/main_menu_grid_bg_margin_vertical"
+            android:background="@drawable/main_menu_bg_moto"
+            android:visibility="@{skinManager.currentSkin.motoBgVisible ? View.VISIBLE : View.GONE}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/main_menu_grid_titlebar_left"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/main_menu_grid_bg_techno"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/main_menu_bg_techno"
+            android:visibility="@{skinManager.currentSkin.technoBgVisible ? View.VISIBLE : View.GONE}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/main_menu_grid_left_guideline"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/main_menu_grid_titlebar_left"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/item_highlight_techno"
+            android:layout_width="@dimen/idle_icon_width"
+            android:layout_height="@dimen/idle_icon_height"
+            android:layout_marginStart="@dimen/item_highlight_techno_margin_start"
+            android:layout_marginTop="@dimen/item_highlight_techno_margin_top"
+            android:visibility="@{skinManager.currentSkin.technoBgVisible ? View.VISIBLE : View.GONE}"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/main_menu_grid_titlebar_left"
+            app:srcCompat="@{currentItem.highlightIconRes}"
+            tools:ignore="ContentDescription"
+            tools:src="@mipmap/ic_launcher_retromoto" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/main_menu_grid"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@{skinManager.currentSkin.mainMenuGridMarginHorizontal}"
+            android:layout_marginTop="@{skinManager.currentSkin.mainMenuGridMarginTop}"
+            android:layout_marginEnd="@{skinManager.currentSkin.mainMenuGridMarginHorizontal}"
+            android:layout_marginBottom="@{skinManager.currentSkin.mainMenuGridMarginBottom}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/main_menu_grid_left_guideline"
+            app:layout_constraintTop_toBottomOf="@+id/main_menu_grid_titlebar_left"
+            tools:itemCount="9"
+            tools:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            tools:layout_marginBottom="@dimen/main_menu_grid_margin_bottom_moto"
+            tools:layout_marginHorizontal="@dimen/main_menu_grid_margin_horizontal_moto"
+            tools:layout_marginTop="@dimen/main_menu_grid_margin_top_moto"
+            tools:listitem="@layout/grid_menu_item"
+            tools:spanCount="3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

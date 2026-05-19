@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="skinManager"
+            type="com.mhous33.retrorazr.app.manager.SkinManager" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@{skinManager.currentSkin.backgroundColor}"
+        tools:background="@color/background_color_moto">
+
+        <EditText
+            android:id="@+id/text_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/idle_text_margin_horizontal_moto"
+            android:background="@drawable/transparent"
+            android:hint="@string/title_greeting"
+            android:imeOptions="actionDone"
+            android:inputType="textVisiblePassword"
+            android:textCursorDrawable="@{skinManager.currentSkin.cursor}"
+            android:theme="@style/RazrText"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:razrTextColor="@{skinManager.currentSkin.toastText}"
+            tools:ignore="Autofill"
+            tools:textColor="@color/toast_text_moto"
+            tools:textCursorDrawable="@drawable/cursor_moto" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

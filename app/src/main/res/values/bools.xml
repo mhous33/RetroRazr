@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="scrollbar_track_always_visible_moto">false</bool>
+    <bool name="scrollbar_track_always_visible_scarlet">true</bool>
+    <bool name="scrollbar_track_always_visible_silver">true</bool>
+    <bool name="scrollbar_track_always_visible_neon">false</bool>
+    <bool name="scrollbar_track_always_visible_techno">true</bool>
+
+    <bool name="soft_keys_centered_moto">false</bool>
+    <bool name="soft_keys_centered_scarlet">true</bool>
+    <bool name="soft_keys_centered_silver">true</bool>
+    <bool name="soft_keys_centered_neon">false</bool>
+    <bool name="soft_keys_centered_techno">false</bool>
+
+</resources>
